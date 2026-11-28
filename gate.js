@@ -3,7 +3,7 @@
 // To remove it: delete this file, class="locked" + the <script> line in index.html, and the "locked" CSS in style.css.
 // /list/ and /privacy/ stay open on purpose (shared lists; App Store privacy link).
 (function () {
-  var HASH = "f3054bb0aca8be0fe6375b54b0f626cc97a29a726a2591e7802590998cf8e9e8";
+  var HASH = "328e5dbead2c087c4a6afe37396e5c8968eaf007d9993a6068c10bc556a9015c";
   var KEY = "fgc-gate";
   var root = document.documentElement;
 
