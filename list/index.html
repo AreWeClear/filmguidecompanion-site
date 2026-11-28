@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://en.wikipedia.org; img-src 'self' https://upload.wikimedia.org https://thumb.wikimedia.org; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A list for you · Film Guide Companion</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<!-- Public page. The list is only in the part of the link after "#", which browsers never send to the server,
+     so nothing about the list is stored or logged anywhere. Posters and descriptions come straight from Wikipedia. -->
+</head>
+<body>
+<header class="site"><div class="wrap wide">
+  <a class="brand" href="/"><img src="/favicon.svg" alt="">Film Guide <small>a Things We See companion</small></a>
+</div></header>
+
+<main><div class="wrap wide">
+  <div id="list" hidden>
+    <p class="eyebrow">A list for you</p>
+    <h1 id="name"></h1>
+    <p class="lead" id="count"></p>
+    <ul class="films" id="films"></ul>
+  </div>
+
+  <div id="bad" hidden>
+    <h1>This list link is incomplete</h1>
+    <p>Part of the link may have been cut off when it was copied or sent. Ask the person who sent it to send it again.</p>
+  </div>
+
+  <div class="callout"><p><strong>Made with Film Guide Companion</strong>, a private movie and TV companion for iPhone (in private testing). This page doesn't track you; the list lives only in the link.</p></div>
+</div></main>
+
+<footer class="site"><div class="wrap wide">© 2026 Film Guide Companion · <a href="/privacy/">Privacy</a></div></footer>
+
+<script src="/list/list.js"></script>
+</body>
+</html>

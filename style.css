@@ -1,0 +1,86 @@
+/* Things We See family template. Same layout as thingswesee.com; each companion sets its own colors here.
+   Film Guide Companion: the app's purple on soft lavender. */
+:root {
+  color-scheme: light dark;
+  --bg: #f6f5fb;
+  --surface: #ffffff;
+  --text: #1f1b2e;
+  --ink: #2b1a52;
+  --muted: #5d5873;
+  --line: #e2def0;
+  --accent: #7a2ff7;
+  --btn: #7a2ff7;
+  --btn-text: #ffffff;
+  --soft: #ece8f6;
+  --hi: #c9962b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14111d;
+    --surface: #1f1a2e;
+    --text: #ebe8f4;
+    --ink: #f1edfb;
+    --muted: #b2abc8;
+    --line: #3a3352;
+    --accent: #b994ff;
+    --btn: #6a24e0;
+    --soft: #241d38;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+.wide { max-width: 1080px; }
+header.site { border-bottom: 1px solid var(--line); }
+header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--ink); text-decoration: none; }
+.brand img { width: 30px; height: 30px; border-radius: 8px; }
+.brand small { font-weight: 600; color: var(--muted); font-size: 14px; }
+nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 15px; }
+nav a:first-child { margin-left: 0; }
+nav a:hover, nav a[aria-current="page"] { color: var(--accent); font-weight: 600; }
+main { padding: 40px 0 56px; }
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.01em; color: var(--ink); }
+h2 { font-size: 22px; line-height: 1.3; margin: 36px 0 8px; color: var(--ink); }
+p, li { color: var(--text); }
+.lead { font-size: 20px; color: var(--muted); margin: 0 0 20px; }
+.muted { color: var(--muted); }
+a { color: var(--accent); }
+.badge { display: inline-block; background: var(--soft); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; font-size: 14px; font-weight: 600; margin-bottom: 18px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 28px 0; padding: 0; list-style: none; }
+.cards li { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.cards strong { display: block; margin-bottom: 4px; color: var(--ink); }
+.cards span { color: var(--muted); font-size: 15px; line-height: 1.5; }
+.callout { background: var(--soft); border-left: 5px solid var(--accent); border-radius: 12px; padding: 16px 18px; margin: 28px 0; }
+.callout p { margin: 0; }
+.eyebrow { font-size: 13px; font-weight: 800; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 6px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; font: inherit; font-size: 16px; font-weight: 600; min-height: 44px; padding: 10px 18px; border-radius: 12px; border: 1px solid var(--btn); background: var(--btn); color: var(--btn-text); text-decoration: none; cursor: pointer; }
+.btn.secondary { background: transparent; color: var(--accent); border-color: var(--line); }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 0; }
+footer.site { border-top: 1px solid var(--line); padding: 20px 0 32px; font-size: 14px; color: var(--muted); }
+footer.site a { color: var(--muted); }
+
+/* A shared list (/list) */
+.films { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 24px 0; padding: 0; list-style: none; }
+@media (min-width: 720px) { .films { grid-template-columns: 1fr 1fr; } }
+.film { display: flex; gap: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
+.film img, .film .noimg { flex: 0 0 92px; width: 92px; height: 136px; border-radius: 10px; object-fit: cover; background: var(--soft); }
+.film .noimg { display: flex; align-items: center; justify-content: center; font-size: 34px; }
+.film h3 { margin: 0; font-size: 18px; line-height: 1.3; color: var(--ink); }
+.film .meta { font-size: 14px; color: var(--muted); margin: 2px 0 6px; }
+.film .about { font-size: 15px; line-height: 1.45; margin: 0 0 8px; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.film .links { display: flex; flex-wrap: wrap; gap: 6px; }
+.film .links a { font-size: 13px; font-weight: 600; text-decoration: none; padding: 4px 10px; border-radius: 999px; background: var(--soft); color: var(--ink); }
+.film .note { font-size: 14px; font-style: italic; color: var(--muted); margin: 0 0 6px; }
+
+@media (max-width: 480px) {
+  h1 { font-size: 28px; }
+  .lead { font-size: 18px; }
+  .film img, .film .noimg { flex-basis: 76px; width: 76px; height: 112px; }
+}
