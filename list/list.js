@@ -1,9 +1,9 @@
 // Shared-list page. Builds everything as plain text (no HTML from the link is ever inserted).
 (function () {
-  // Link format: /list/#d=<JSON, URL-encoded>  JSON: { v: 1, n: "Movies for Mom", i: [[article, name, year, "m"|"t", note?], …] }
-  var data;
+  // Link format: /list/#d=<JSON, URL-encoded>  JSON: { v: 1, n: "Movies for Mom", f?: "Mark" (recommended by), i: [[article, name, year, "m"|"t", note?, wikidataId?], …] }
+  var data, m;
   try {
-    var m = location.hash.match(/[#&]d=([^&]+)/);
+    m = location.hash.match(/[#&]d=([^&]+)/);
     data = m && JSON.parse(decodeURIComponent(m[1]));
   } catch (e) { data = null; }
   if (!data || !Array.isArray(data.i) || !data.i.length) { document.getElementById('bad').hidden = false; return; }
@@ -13,6 +13,9 @@
   document.title = (data.n || 'A list') + ' · Film Guide Companion';
   document.getElementById('name').textContent = data.n || 'A list for you';
   document.getElementById('count').textContent = data.i.length + (data.i.length === 1 ? ' title' : ' titles');
+  if (typeof data.f === 'string' && data.f) document.getElementById('eyebrow').textContent = 'Recommended by ' + data.f.slice(0, 40);
+  // Hands the same list to the Film Guide app (thingswewatch://), which asks before adding anything.
+  document.getElementById('addapp').href = 'thingswewatch://add?d=' + m[1];
   var ul = document.getElementById('films');
 
   data.i.slice(0, 200).forEach(function (it) {

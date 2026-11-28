@@ -96,3 +96,5 @@ html.locked body > :not(#gate) { display: none !important; }
 #gate button { width: 100%; margin-top: 12px; font: inherit; font-weight: 600; padding: 12px; border: 0; border-radius: 12px; background: var(--btn); color: var(--btn-text); cursor: pointer; }
 #gate .gate-msg { min-height: 1.5em; color: #c0392b; font-size: 15px; margin: 12px 0 0; }
 @media (prefers-color-scheme: dark) { #gate .gate-msg { color: #ff8a80; } }
+.addapp { margin: 4px 0 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.addapp .muted { font-size: 14px; }
