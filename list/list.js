@@ -1,6 +1,6 @@
 // Shared-list page. Builds everything as plain text (no HTML from the link is ever inserted).
 (function () {
-  // Link format: /list/#d=<JSON, URL-encoded>  JSON: { v: 1, n: "Movies for Mom", f?: "Mark" (recommended by), i: [[article, name, year, "m"|"t", note?, wikidataId?], …] }
+  // Link format: /list/#d=<JSON, URL-encoded>  JSON: { v: 1, n: "Movies for Mom", f?: "Mark" (recommended by), i: [[article, name, year, "m"|"t", note?, wikidataId?, headsUp?], …] }  headsUp: ["shaky","needles",…]
   var data, m;
   try {
     m = location.hash.match(/[#&]d=([^&]+)/);
@@ -17,6 +17,7 @@
   // Hands the same list to the Film Guide app (thingswewatch://), which asks before adding anything.
   document.getElementById('addapp').href = 'thingswewatch://add?d=' + m[1];
   var ul = document.getElementById('films');
+  var HEADS = { animals: '🐾 Animals harmed', needles: '💉 Needles', shaky: '🎥 Shaky cam', violence: '🩸 Graphic violence', flashing: '⚡ Flashing lights', jumps: '😱 Jump scares' };
 
   data.i.slice(0, 200).forEach(function (it) {
     var article = it[0] || '', name = String(it[1] || article.replace(/_/g, ' ')), year = it[2], tv = it[3] === 't', note = it[4];
@@ -27,6 +28,8 @@
     box.appendChild(el('h3', null, name));
     box.appendChild(el('div', 'meta', [tv ? 'TV series' : 'Movie', year].filter(Boolean).join(' · ')));
     if (note) box.appendChild(el('p', 'note', '“' + note + '”'));
+    var heads = Array.isArray(it[6]) ? it[6].filter(function (k) { return HEADS[k]; }).map(function (k) { return HEADS[k]; }) : [];
+    if (heads.length) box.appendChild(el('p', 'heads', '⚠️ Heads-up: ' + heads.join(', ')));
     var about = el('p', 'about');
     box.appendChild(about);
     var links = el('div', 'links');
@@ -34,6 +37,7 @@
     add('Where to watch', 'https://www.justwatch.com/us/search?q=' + q(name));
     add('Trailer', 'https://www.youtube.com/results?search_query=' + q(name + (year ? ' ' + year : '') + ' trailer'));
     add('IMDb', 'https://www.imdb.com/find/?q=' + q(name + (year ? ' ' + year : '')));
+    add('Does The Dog Die', 'https://www.google.com/search?q=' + q('site:doesthedogdie.com ' + name + (year ? ' ' + year : '')));
     if (article) add('Wikipedia', 'https://en.wikipedia.org/wiki/' + q(article));
     box.appendChild(links);
     li.appendChild(box);
