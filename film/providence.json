@@ -1,0 +1,719 @@
+{
+ "v": 1,
+ "city": "providence",
+ "name": "Providence",
+ "state": "RI",
+ "tz": "America/New_York",
+ "built": "2026-12-02T17:02",
+ "credits": [
+  "Film details: Wikidata (CC0)",
+  "Theaters: © OpenStreetMap contributors (ODbL)",
+  "Summaries: Wikipedia (CC BY-SA)"
+ ],
+ "notes": "Films are what's in US theaters nationally (opened in the last 6 weeks, or opening in the next 60 days), not a per-theater schedule. No showtimes yet: use showtimes_url / fandango_url.",
+ "theaters": [
+  {
+   "id": "osm-w746961465",
+   "name": "Providence Place Cinemas 16 and IMAX",
+   "address": "10 Providence Place, Providence",
+   "lat": 41.82676,
+   "lon": -71.41671,
+   "miles": 0.3,
+   "website": "https://www.showcasecinemas.com/theater-info/providence-place-cinemas-16-and-imax",
+   "screens": 16,
+   "formats": [
+    "IMAX"
+   ],
+   "showtimes_url": "https://www.google.com/search?q=Providence%20Place%20Cinemas%2016%20and%20IMAX%20Providence%20showtimes",
+   "fandango_url": "https://www.fandango.com/search?q=Providence%20Place%20Cinemas%2016%20and%20IMAX&mode=theaters",
+   "open": "thingswewatch://theater?osm=w746961465&name=Providence%20Place%20Cinemas%2016%20and%20IMAX"
+  },
+  {
+   "id": "osm-n1957901760",
+   "name": "Avon Cinema",
+   "lat": 41.82886,
+   "lon": -71.40088,
+   "miles": 0.7,
+   "showtimes_url": "https://www.google.com/search?q=Avon%20Cinema%20Providence%20showtimes",
+   "fandango_url": "https://www.fandango.com/search?q=Avon%20Cinema&mode=theaters",
+   "open": "thingswewatch://theater?osm=n1957901760&name=Avon%20Cinema"
+  },
+  {
+   "id": "osm-w185995878",
+   "name": "Apple Cinemas",
+   "lat": 41.72203,
+   "lon": -71.47314,
+   "miles": 7.7,
+   "showtimes_url": "https://www.google.com/search?q=Apple%20Cinemas%20Providence%20showtimes",
+   "fandango_url": "https://www.fandango.com/search?q=Apple%20Cinemas&mode=theaters",
+   "open": "thingswewatch://theater?osm=w185995878&name=Apple%20Cinemas"
+  },
+  {
+   "id": "osm-w214857605",
+   "name": "Showcase Cinema de Lux North Attleboro",
+   "address": "640 South Washington Street",
+   "lat": 41.95422,
+   "lon": -71.34192,
+   "miles": 9.7,
+   "website": "https://www.showcasecinemas.com/showtimes/north-attleboro/ma/showcase-cinemas-north-attleboro",
+   "screens": 12,
+   "showtimes_url": "https://www.google.com/search?q=Showcase%20Cinema%20de%20Lux%20North%20Attleboro%20Providence%20showtimes",
+   "fandango_url": "https://www.fandango.com/search?q=Showcase%20Cinema%20de%20Lux%20North%20Attleboro&mode=theaters",
+   "open": "thingswewatch://theater?osm=w214857605&name=Showcase%20Cinema%20de%20Lux%20North%20Attleboro"
+  },
+  {
+   "id": "osm-w697826159",
+   "name": "Rustic Drive-in",
+   "address": "Route 146, North Smithfield",
+   "lat": 41.95672,
+   "lon": -71.49253,
+   "miles": 10.0,
+   "website": "https://www.yourneighborhoodtheatre.com/theaters.php?ID=7312",
+   "drive_in": true,
+   "showtimes_url": "https://www.google.com/search?q=Rustic%20Drive-in%20North%20Smithfield%20showtimes",
+   "fandango_url": "https://www.fandango.com/search?q=Rustic%20Drive-in&mode=theaters",
+   "open": "thingswewatch://theater?osm=w697826159&name=Rustic%20Drive-in"
+  },
+  {
+   "id": "osm-w644898653",
+   "name": "Regal Swansea",
+   "address": "207 Swansea Mall Drive, Swansea",
+   "lat": 41.75254,
+   "lon": -71.21238,
+   "miles": 11.4,
+   "website": "https://www.regmovies.com/theatres/regal-swansea/0685",
+   "showtimes_url": "https://www.google.com/search?q=Regal%20Swansea%20Swansea%20showtimes",
+   "fandango_url": "https://www.fandango.com/search?q=Regal%20Swansea&mode=theaters",
+   "open": "thingswewatch://theater?osm=w644898653&name=Regal%20Swansea"
+  },
+  {
+   "id": "osm-n13353716536",
+   "name": "Route One Cinema Pub",
+   "address": "652 East Washington Street, North Attleborough",
+   "lat": 41.98425,
+   "lon": -71.32973,
+   "miles": 11.9,
+   "showtimes_url": "https://www.google.com/search?q=Route%20One%20Cinema%20Pub%20North%20Attleborough%20showtimes",
+   "fandango_url": "https://www.fandango.com/search?q=Route%20One%20Cinema%20Pub&mode=theaters",
+   "open": "thingswewatch://theater?osm=n13353716536&name=Route%20One%20Cinema%20Pub"
+  },
+  {
+   "id": "osm-w29320147",
+   "name": "Showcase Theaters Warwick",
+   "lat": 41.66404,
+   "lon": -71.49576,
+   "miles": 11.9,
+   "showtimes_url": "https://www.google.com/search?q=Showcase%20Theaters%20Warwick%20Providence%20showtimes",
+   "fandango_url": "https://www.fandango.com/search?q=Showcase%20Theaters%20Warwick&mode=theaters",
+   "open": "thingswewatch://theater?osm=w29320147&name=Showcase%20Theaters%20Warwick"
+  }
+ ],
+ "films": [
+  {
+   "id": "Q126390739",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-20",
+   "minutes": 158,
+   "mpa": "PG-13",
+   "genres": [
+    "Drama",
+    "Action",
+    "Adventure"
+   ],
+   "rt": "74%",
+   "imdb": "tt32558705",
+   "article": "The_Hunger_Games:_Sunrise_on_the_Reaping",
+   "about": "The Hunger Games: Sunrise on the Reaping is a 2026 American dystopian film produced and directed by Francis Lawrence from a screenplay by Billy Ray and Michael Lesslie.",
+   "open": "thingswewatch://film?q=Q126390739"
+  },
+  {
+   "id": "Q137652478",
+   "title": "Fjord",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-23",
+   "minutes": 146,
+   "mpa": "R",
+   "genres": [
+    "Drama"
+   ],
+   "rt": "91%",
+   "imdb": "tt35410859",
+   "article": "Fjord_(film)",
+   "about": "Fjord is a 2026 legal thriller family drama film written, directed and co-produced by Cristian Mungiu.",
+   "open": "thingswewatch://film?q=Q137652478"
+  },
+  {
+   "id": "Q134548431",
+   "title": "La bola negra",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-02",
+   "minutes": 155,
+   "mpa": "R",
+   "genres": [
+    "Drama",
+    "Historical",
+    "LGBTQ-related"
+   ],
+   "rt": "86%",
+   "imdb": "tt35511966",
+   "article": "La_bola_negra",
+   "about": "La bola negra, also known as The Black Ball, is a 2026 drama film directed by Javier Calvo and Javier Ambrossi, from a screenplay they co-wrote with Alberto Conejero.",
+   "open": "thingswewatch://film?q=Q134548431"
+  },
+  {
+   "id": "Q136524973",
+   "title": "I Play Rocky",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-06",
+   "minutes": 128,
+   "mpa": "PG-13",
+   "genres": [
+    "Drama",
+    "Biographical"
+   ],
+   "rt": "88%",
+   "imdb": "tt11995650",
+   "article": "I_Play_Rocky",
+   "about": "I Play Rocky is a 2026 American biographical drama film directed by Peter Farrelly and written by Peter Gamble.",
+   "open": "thingswewatch://film?q=Q136524973"
+  },
+  {
+   "id": "Q136650058",
+   "title": "Ebenezer",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-13",
+   "minutes": 116,
+   "mpa": "PG-13",
+   "genres": [
+    "Fantasy",
+    "Christmas"
+   ],
+   "imdb": "tt38773219",
+   "article": "Ebenezer_(2026_film)",
+   "about": "Ebenezer (also known as Ebenezer: A Christmas Carol) is a 2026 Gothic film directed and co-edited by Ti West, and written by Nathaniel Halpern, based on the 1843 novel A Christmas Carol by Charles Dickens.",
+   "open": "thingswewatch://film?q=Q136650058"
+  },
+  {
+   "id": "Q135713425",
+   "title": "Focker-in-Law",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-25",
+   "minutes": 105,
+   "mpa": "PG-13",
+   "genres": [
+    "Comedy"
+   ],
+   "imdb": "tt34966140",
+   "article": "Focker_In-Law",
+   "about": "Focker In-Law is a 2026 American comedy film written and directed by John Hamburg from a story by Hamburg, Ilana Glazer, and Austen Earl.",
+   "open": "thingswewatch://film?q=Q135713425"
+  },
+  {
+   "id": "Q124409386",
+   "title": "Klara and the Sun",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-23",
+   "mpa": "PG-13",
+   "genres": [
+    "Drama",
+    "Science fiction",
+    "Dystopian"
+   ],
+   "rt": "25%",
+   "imdb": "tt14371256",
+   "article": "Klara_and_the_Sun_(film)",
+   "about": "Klara and the Sun is a 2026 dystopian science fiction film directed by Taika Waititi and adapted by Waititi and Dahvi Waller from Kazuo Ishiguro's 2021 novel.",
+   "open": "thingswewatch://film?q=Q124409386"
+  },
+  {
+   "id": "Q134236545",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-25",
+   "minutes": 140,
+   "genres": [
+    "Comedy drama",
+    "Crime drama"
+   ],
+   "imdb": "tt36408401",
+   "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+   "about": "The Further Mis-Adventures of Cliff Booth is a 2026 American crime comedy drama film directed by David Fincher and written by Quentin Tarantino.",
+   "open": "thingswewatch://film?q=Q134236545"
+  },
+  {
+   "id": "Q136700760",
+   "title": "Godzilla Minus Zero",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-03",
+   "minutes": 135,
+   "mpa": "R",
+   "genres": [
+    "Drama",
+    "Action",
+    "Horror"
+   ],
+   "rt": "90%",
+   "imdb": "tt34384661",
+   "article": "Godzilla_Minus_Zero",
+   "about": "Godzilla Minus Zero (Japanese: ゴジラ-0.0（マイナスゼロ）, Hepburn: Gojira Mainasu Zero) is a 2026 Japanese epic kaiju film written, directed, and with visual effects by Takashi Yamazaki.",
+   "open": "thingswewatch://film?q=Q136700760"
+  },
+  {
+   "id": "Q137843740",
+   "title": "Possible Love",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-23",
+   "minutes": 165,
+   "mpa": "R",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "rt": "97%",
+   "imdb": "tt37803364",
+   "article": "Possible_Love",
+   "about": "Possible Love (Korean: 가능한 사랑) is a 2026 drama film directed by Lee Chang-dong, from a screenplay he co-wrote with Oh Jung-mi.",
+   "open": "thingswewatch://film?q=Q137843740"
+  },
+  {
+   "id": "Q128502486",
+   "title": "Josephine",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-20",
+   "minutes": 120,
+   "mpa": "R",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "rt": "96%",
+   "imdb": "tt32321285",
+   "article": "Josephine_(2026_film)",
+   "about": "Josephine is a 2026 American psychological drama film written, directed, and produced by Beth de Araújo.",
+   "open": "thingswewatch://film?q=Q128502486"
+  },
+  {
+   "id": "Q137826900",
+   "title": "The Mosquito Bowl",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-30",
+   "genres": [
+    "Action",
+    "Sport",
+    "Historical"
+   ],
+   "rt": "40%",
+   "imdb": "tt36413910",
+   "article": "The_Mosquito_Bowl",
+   "about": "The Mosquito Bowl is a 2026 American war film directed, co-written, and produced by Peter Berg for Netflix.",
+   "open": "thingswewatch://film?q=Q137826900"
+  },
+  {
+   "id": "Q136428321",
+   "title": "Wicker",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-23",
+   "minutes": 105,
+   "mpa": "R",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "rt": "94%",
+   "imdb": "tt29611136",
+   "article": "Wicker_(film)",
+   "about": "Wicker is a 2026 independent romantic fantasy comedy-drama film written and directed by Alex Huston Fischer and Eleanor Wilson, based on the short story \"The Wicker Husband\" by Ursula Wills.",
+   "open": "thingswewatch://film?q=Q136428321"
+  },
+  {
+   "id": "Q134520822",
+   "title": "How to Rob a Bank",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-13",
+   "minutes": 122,
+   "mpa": "R",
+   "genres": [
+    "Heist"
+   ],
+   "imdb": "tt35866986",
+   "article": "How_to_Rob_a_Bank_(2026_film)",
+   "about": "How to Rob a Bank is a 2026 American action comedy heist film directed by David Leitch and written by Mark Bianculli.",
+   "open": "thingswewatch://film?q=Q134520822"
+  },
+  {
+   "id": "Q139042812",
+   "title": "Club Kid",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-06",
+   "minutes": 121,
+   "mpa": "R",
+   "genres": [
+    "Drama"
+   ],
+   "rt": "98%",
+   "imdb": "tt38058097",
+   "article": "Club_Kid_(film)",
+   "about": "Club Kid is a 2026 American comedy-drama film written, directed, and starring Jordan Firstman, in his feature directorial debut.",
+   "open": "thingswewatch://film?q=Q139042812"
+  },
+  {
+   "id": "Q137722359",
+   "title": "Elsinore",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-20",
+   "genres": [
+    "Drama",
+    "Biographical"
+   ],
+   "rt": "88%",
+   "imdb": "tt37363222",
+   "article": "Elsinore_(film)",
+   "about": "Elsinore is a 2026 biographical drama film directed by Simon Stone and written by Stephen Beresford.",
+   "open": "thingswewatch://film?q=Q137722359"
+  },
+  {
+   "id": "Q134114136",
+   "title": "The Only Living Pickpocket In New York",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-23",
+   "minutes": 88,
+   "mpa": "R",
+   "genres": [
+    "Crime"
+   ],
+   "rt": "98%",
+   "imdb": "tt36482679",
+   "article": "The_Only_Living_Pickpocket_in_New_York",
+   "about": "The Only Living Pickpocket in New York is a 2026 American crime thriller film written and directed by Noah Segan.",
+   "open": "thingswewatch://film?q=Q134114136"
+  },
+  {
+   "id": "Q140673920",
+   "title": "Ali G: Who Iz I?",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-23",
+   "minutes": 89,
+   "mpa": "R",
+   "genres": [
+    "Comedy",
+    "Mockumentary",
+    "Satirical"
+   ],
+   "imdb": "tt43655467",
+   "article": "Ali_G:_Who_Iz_I?",
+   "about": "Ali G: Who Iz I?",
+   "open": "thingswewatch://film?q=Q140673920"
+  },
+  {
+   "id": "Q136757568",
+   "title": "Heartland",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-13",
+   "genres": [
+    "Thriller",
+    "Mystery"
+   ],
+   "imdb": "tt38213251",
+   "article": "Heartland_(2026_film)",
+   "about": "Heartland is a 2026 American mystery thriller film written and directed by Shana Feste, and starring Jessica Chastain as a former country singer who returns to Nashville in search of her missing niece.",
+   "open": "thingswewatch://film?q=Q136757568"
+  },
+  {
+   "id": "Q136502675",
+   "title": "Ghost Soldier",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-06",
+   "mpa": "PG-13",
+   "genres": [
+    "Action"
+   ],
+   "imdb": "tt38686316",
+   "article": "Ghost_Soldier_(film)",
+   "about": "Ghost Soldier is a 2026 American action film directed by William Eubank and written by Chris Papasadero.",
+   "open": "thingswewatch://film?q=Q136502675"
+  },
+  {
+   "id": "Q141189422",
+   "title": "Guarding Stars",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-18",
+   "genres": [
+    "Christmas",
+    "Romantic comedy"
+   ],
+   "imdb": "tt6611324",
+   "article": "Guarding_Stars",
+   "about": "Guarding Stars is a 2026 American Christmas romantic comedy film directed by Elizabeth Allen Rosenbaum from a screenplay by Erin Cardillo, Richard Keith, Gina Matthews, and Grant Scharbo, based on the 2022 novel The Bodyguard by Katherine Center.",
+   "open": "thingswewatch://film?q=Q141189422"
+  },
+  {
+   "id": "Q135644103",
+   "title": "Being Heumann",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-06",
+   "mpa": "R",
+   "genres": [
+    "Drama",
+    "Biographical",
+    "Historical"
+   ],
+   "imdb": "tt15095848",
+   "article": "Being_Heumann",
+   "about": "Being Heumann is a 2026 American biographical drama film directed by Sian Heder, starring Ruth Madeley as disability rights activist Judith Heumann, and Mark Ruffalo as United States Secretary of Health and Human Services Joseph A. Califano Jr., who opposed the movement, led by Heumann, for the first U.S. federal civil rights protection for people with disabilities.",
+   "open": "thingswewatch://film?q=Q135644103"
+  },
+  {
+   "id": "Q132240256",
+   "title": "The Mongoose",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-30",
+   "minutes": 98,
+   "mpa": "R",
+   "genres": [
+    "Action"
+   ],
+   "imdb": "tt13611778",
+   "article": "The_Mongoose_(film)",
+   "about": "The Mongoose is a 2026 action thriller film written by Thompson Evans, directed by Mark Vanselow in his directorial debut and starring Liam Neeson, Marisa Tomei, Ving Rhames, and Michael Chiklis.",
+   "open": "thingswewatch://film?q=Q132240256"
+  },
+  {
+   "id": "Q134545992",
+   "title": "Hershey",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-25",
+   "mpa": "PG",
+   "genres": [
+    "Drama",
+    "Biographical"
+   ],
+   "imdb": "tt17055444",
+   "article": "Hershey_(film)",
+   "about": "Hershey is a 2026 American biographical drama film directed by Mark Waters and written by Sharon Paul and Timothy Michael Hayes and produced by The Hershey Company and Angel Studios.",
+   "open": "thingswewatch://film?q=Q134545992"
+  },
+  {
+   "id": "Q137836706",
+   "title": "Queen at Sea",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-30",
+   "genres": [
+    "Drama"
+   ],
+   "rt": "93%",
+   "imdb": "tt27541205",
+   "article": "Queen_at_Sea",
+   "about": "Queen at Sea is a 2026 drama film written and directed by Lance Hammer.",
+   "open": "thingswewatch://film?q=Q137836706"
+  },
+  {
+   "id": "Q131935663",
+   "title": "A Talent for Murder",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-23",
+   "minutes": 106,
+   "mpa": "R",
+   "genres": [
+    "Thriller"
+   ],
+   "rt": "78%",
+   "imdb": "tt14129116",
+   "article": "A_Talent_for_Murder_(2026_film)",
+   "about": "A Talent for Murder is a 2026 thriller film about acclaimed novelist Patricia Highsmith, directed by Anton Corbijn and adapted by Joanna Murray-Smith from her 2014 play Switzerland.",
+   "open": "thingswewatch://film?q=Q131935663"
+  },
+  {
+   "id": "Q129814796",
+   "title": "Way of the Warrior Kid",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-20",
+   "minutes": 106,
+   "mpa": "PG-13",
+   "genres": [
+    "Drama"
+   ],
+   "imdb": "tt32213169",
+   "article": "Way_of_the_Warrior_Kid",
+   "about": "Way of the Warrior Kid is a 2026 American drama film directed by McG and written by Will Staples.",
+   "open": "thingswewatch://film?q=Q129814796"
+  },
+  {
+   "id": "Q117253374",
+   "title": "Musk",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-23",
+   "minutes": 225,
+   "mpa": "R",
+   "genres": [
+    "Documentary"
+   ],
+   "rt": "95%",
+   "imdb": "tt27041231",
+   "article": "Musk_(film)",
+   "about": "Musk is a 2026 documentary film directed by Alex Gibney.",
+   "open": "thingswewatch://film?q=Q117253374"
+  },
+  {
+   "id": "Q136706560",
+   "title": "Behemoth!",
+   "year": 2026,
+   "status": "soon",
+   "opened": "2026-12-04",
+   "genres": [
+    "Drama"
+   ],
+   "rt": "82%",
+   "imdb": "tt36415529",
+   "article": "Behemoth!",
+   "about": "Behemoth!",
+   "open": "thingswewatch://film?q=Q136706560"
+  },
+  {
+   "id": "Q131381634",
+   "title": "The Gallerist",
+   "year": 2026,
+   "status": "soon",
+   "opened": "2026-12-04",
+   "minutes": 94,
+   "genres": [
+    "Thriller",
+    "Black comedy"
+   ],
+   "rt": "54%",
+   "imdb": "tt34382912",
+   "article": "The_Gallerist_(film)",
+   "about": "The Gallerist is a 2026 American dark comedy thriller film directed by Cathy Yan and starring Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli XCX, Zach Galifianakis, Da'Vine Joy Randolph, and Catherine Zeta-Jones.",
+   "open": "thingswewatch://film?q=Q131381634"
+  },
+  {
+   "id": "Q136391219",
+   "title": "Ink",
+   "year": 2026,
+   "status": "soon",
+   "opened": "2026-12-11",
+   "minutes": 116,
+   "mpa": "R",
+   "genres": [
+    "Drama",
+    "Biographical"
+   ],
+   "rt": "73%",
+   "imdb": "tt37967547",
+   "article": "Ink_(2026_film)",
+   "about": "Ink is a 2026 biographical drama film directed by Danny Boyle from a screenplay by James Graham adapted from his 2017 stage play.",
+   "open": "thingswewatch://film?q=Q136391219"
+  },
+  {
+   "id": "Q136458718",
+   "title": "Rose",
+   "year": 2026,
+   "status": "soon",
+   "opened": "2026-12-11",
+   "minutes": 94,
+   "genres": [
+    "Drama",
+    "Historical"
+   ],
+   "rt": "97%",
+   "imdb": "tt25399154",
+   "article": "Rose_(2026_film)",
+   "about": "Rose is a 2026 drama film directed by Markus Schleinzer, co-written with Alexander Brom.",
+   "open": "thingswewatch://film?q=Q136458718"
+  },
+  {
+   "id": "Q138029709",
+   "title": "Clarissa",
+   "year": 2026,
+   "status": "soon",
+   "opened": "2026-12-11",
+   "genres": [
+    "Drama",
+    "Historical"
+   ],
+   "imdb": "tt33335610",
+   "article": "Clarissa_(2026_film)",
+   "about": "Clarissa is a 2026 drama film directed and produced by Arie Esiri and Chuko Esiri.",
+   "open": "thingswewatch://film?q=Q138029709"
+  },
+  {
+   "id": "Q133885802",
+   "title": "The Debut",
+   "year": 2026,
+   "status": "soon",
+   "opened": "2026-12-11",
+   "minutes": 105,
+   "mpa": "R",
+   "genres": [
+    "Musical"
+   ],
+   "imdb": "tt34718200",
+   "article": "The_Debut_(2026_film)",
+   "about": "The Debut is a 2026 American musical comedy-drama film written, co-produced and directed by Jesse Eisenberg.",
+   "open": "thingswewatch://film?q=Q133885802"
+  },
+  {
+   "id": "Q135267913",
+   "title": "Artificial",
+   "year": 2026,
+   "status": "soon",
+   "opened": "2026-12-25",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Biographical"
+   ],
+   "rt": "95%",
+   "imdb": "tt37171180",
+   "article": "Artificial_(2026_film)",
+   "about": "Artificial is a 2026 biographical comedy-drama film directed and co-produced by Luca Guadagnino and written by Simon Rich.",
+   "open": "thingswewatch://film?q=Q135267913"
+  },
+  {
+   "id": "Q134114137",
+   "title": "Pendulum",
+   "year": 2027,
+   "status": "soon",
+   "opened": "2027-01-01",
+   "mpa": "R",
+   "genres": [
+    "Horror",
+    "Thriller",
+    "Mystery"
+   ],
+   "imdb": "tt34378250",
+   "article": "Pendulum_(2027_film)",
+   "about": "Pendulum is an upcoming American horror mystery thriller film written and directed by Mark Heyman, starring Joseph Gordon-Levitt, Phoebe Dynevor, Jacki Weaver and Norman Reedus, and produced by Darren Aronofsky.",
+   "open": "thingswewatch://film?q=Q134114137"
+  }
+ ],
+ "showtimes": []
+}

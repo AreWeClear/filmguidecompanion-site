@@ -1,0 +1,40 @@
+# Rebuilds the per-city film files once a day and publishes them at thefilmcompanion.com/film/<city>.json.
+# Runs on GitHub's computers. The phone never contacts Wikidata/OpenStreetMap for this; it only downloads the finished file.
+name: Build city film files
+
+on:
+  schedule:
+    - cron: "23 10 * * *"   # once a day, 10:23 UTC (early morning in the US)
+  workflow_dispatch: {}     # "Run workflow" button for a rebuild on demand
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-film
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build every city
+        run: python3 -I builder/build.py
+      - name: Publish
+        run: |
+          for f in builder/cities/*.json; do
+            c=$(basename "$f" .json)
+            [ -f "builder/out/$c.json" ] && cp "builder/out/$c.json" "film/$c.json"
+          done
+          cp builder/out/cities.json film/cities.json
+          git config user.name "Film Guide city builder"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add film
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "City film files rebuilt $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git push

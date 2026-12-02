@@ -1,0 +1,29 @@
+{
+ "v": 1,
+ "cities": [
+  {
+   "key": "albuquerque",
+   "name": "Albuquerque",
+   "state": "NM",
+   "lat": 35.0844,
+   "lon": -106.6504,
+   "tz": "America/Denver",
+   "file": "https://thefilmcompanion.com/film/albuquerque.json",
+   "theaters": 13,
+   "films": 36,
+   "built": "2026-12-02T15:00"
+  },
+  {
+   "key": "providence",
+   "name": "Providence",
+   "state": "RI",
+   "lat": 41.824,
+   "lon": -71.4128,
+   "tz": "America/New_York",
+   "file": "https://thefilmcompanion.com/film/providence.json",
+   "theaters": 8,
+   "films": 36,
+   "built": "2026-12-02T17:02"
+  }
+ ]
+}
