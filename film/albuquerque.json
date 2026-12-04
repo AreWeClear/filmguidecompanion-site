@@ -4,7 +4,7 @@
  "name": "Albuquerque",
  "state": "NM",
  "tz": "America/Denver",
- "built": "2026-12-02T15:00",
+ "built": "2026-12-04T12:15",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -292,6 +292,7 @@
    "year": 2026,
    "status": "now",
    "opened": "2026-10-23",
+   "minutes": 116,
    "mpa": "PG-13",
    "genres": [
     "Drama",
@@ -312,8 +313,8 @@
    "opened": "2026-11-25",
    "minutes": 140,
    "genres": [
-    "Comedy drama",
-    "Crime drama"
+    "Crime drama",
+    "Comedy drama"
    ],
    "imdb": "tt36408401",
    "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
@@ -393,6 +394,22 @@
    "open": "thingswewatch://film?q=Q137826900"
   },
   {
+   "id": "Q136108814",
+   "title": "Violent Night 2",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-04",
+   "mpa": "R",
+   "genres": [
+    "Action comedy",
+    "Christmas"
+   ],
+   "imdb": "tt32432428",
+   "article": "Violent_Night_2",
+   "about": "Violent Night 2 is a 2026 American Christmas action comedy film directed by Tommy Wirkola and written by Pat Casey and Josh Miller.",
+   "open": "thingswewatch://film?q=Q136108814"
+  },
+  {
    "id": "Q136428321",
    "title": "Wicker",
    "year": 2026,
@@ -425,6 +442,38 @@
    "article": "How_to_Rob_a_Bank_(2026_film)",
    "about": "How to Rob a Bank is a 2026 American action comedy heist film directed by David Leitch and written by Mark Bianculli.",
    "open": "thingswewatch://film?q=Q134520822"
+  },
+  {
+   "id": "Q136706560",
+   "title": "Behemoth!",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-04",
+   "genres": [
+    "Drama"
+   ],
+   "rt": "82%",
+   "imdb": "tt36415529",
+   "article": "Behemoth!",
+   "about": "Behemoth!",
+   "open": "thingswewatch://film?q=Q136706560"
+  },
+  {
+   "id": "Q131381634",
+   "title": "The Gallerist",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-04",
+   "minutes": 94,
+   "genres": [
+    "Thriller",
+    "Black comedy"
+   ],
+   "rt": "54%",
+   "imdb": "tt34382912",
+   "article": "The_Gallerist_(film)",
+   "about": "The Gallerist is a 2026 American dark comedy thriller film directed by Cathy Yan and starring Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli XCX, Zach Galifianakis, Da'Vine Joy Randolph, and Catherine Zeta-Jones.",
+   "open": "thingswewatch://film?q=Q131381634"
   },
   {
    "id": "Q139042812",
@@ -477,6 +526,22 @@
    "open": "thingswewatch://film?q=Q134114136"
   },
   {
+   "id": "Q129998561",
+   "title": "The Man with the Bag",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-02",
+   "mpa": "PG",
+   "genres": [
+    "Action comedy",
+    "Christmas"
+   ],
+   "imdb": "tt16995302",
+   "article": "The_Man_with_the_Bag_(film)",
+   "about": "The Man with the Bag is a 2026 American Christmas adventure comedy film directed by Adam Shankman and written by Allan Rice.",
+   "open": "thingswewatch://film?q=Q129998561"
+  },
+  {
    "id": "Q140673920",
    "title": "Ali G: Who Iz I?",
    "year": 2026,
@@ -510,6 +575,21 @@
    "open": "thingswewatch://film?q=Q136757568"
   },
   {
+   "id": "Q141189422",
+   "title": "Guarding Stars",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-18",
+   "genres": [
+    "Romantic comedy",
+    "Christmas"
+   ],
+   "imdb": "tt6611324",
+   "article": "Guarding_Stars",
+   "about": "Guarding Stars is a 2026 American Christmas romantic comedy film directed by Elizabeth Allen Rosenbaum from a screenplay by Erin Cardillo, Richard Keith, Gina Matthews, and Grant Scharbo, based on the 2022 novel The Bodyguard by Katherine Center.",
+   "open": "thingswewatch://film?q=Q141189422"
+  },
+  {
    "id": "Q136502675",
    "title": "Ghost Soldier",
    "year": 2026,
@@ -523,21 +603,6 @@
    "article": "Ghost_Soldier_(film)",
    "about": "Ghost Soldier is a 2026 American action film directed by William Eubank and written by Chris Papasadero.",
    "open": "thingswewatch://film?q=Q136502675"
-  },
-  {
-   "id": "Q141189422",
-   "title": "Guarding Stars",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-18",
-   "genres": [
-    "Christmas",
-    "Romantic comedy"
-   ],
-   "imdb": "tt6611324",
-   "article": "Guarding_Stars",
-   "about": "Guarding Stars is a 2026 American Christmas romantic comedy film directed by Elizabeth Allen Rosenbaum from a screenplay by Erin Cardillo, Richard Keith, Gina Matthews, and Grant Scharbo, based on the 2022 novel The Bodyguard by Katherine Center.",
-   "open": "thingswewatch://film?q=Q141189422"
   },
   {
    "id": "Q135644103",
@@ -557,6 +622,21 @@
    "open": "thingswewatch://film?q=Q135644103"
   },
   {
+   "id": "Q137836706",
+   "title": "Queen at Sea",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-30",
+   "genres": [
+    "Drama"
+   ],
+   "rt": "93%",
+   "imdb": "tt27541205",
+   "article": "Queen_at_Sea",
+   "about": "Queen at Sea is a 2026 drama film written and directed by Lance Hammer.",
+   "open": "thingswewatch://film?q=Q137836706"
+  },
+  {
    "id": "Q132240256",
    "title": "The Mongoose",
    "year": 2026,
@@ -573,6 +653,23 @@
    "open": "thingswewatch://film?q=Q132240256"
   },
   {
+   "id": "Q132168877",
+   "title": "November 1963",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-04",
+   "minutes": 120,
+   "genres": [
+    "Biographical",
+    "Historical",
+    "Crime drama"
+   ],
+   "imdb": "tt9219630",
+   "article": "November_1963_(film)",
+   "about": "November 1963 is a 2026 biographical historical crime drama film directed by Roland Joffé about the assassination of John F. Kennedy, and alleged involvement of the Chicago Outfit.",
+   "open": "thingswewatch://film?q=Q132168877"
+  },
+  {
    "id": "Q134545992",
    "title": "Hershey",
    "year": 2026,
@@ -587,21 +684,6 @@
    "article": "Hershey_(film)",
    "about": "Hershey is a 2026 American biographical drama film directed by Mark Waters and written by Sharon Paul and Timothy Michael Hayes and produced by The Hershey Company and Angel Studios.",
    "open": "thingswewatch://film?q=Q134545992"
-  },
-  {
-   "id": "Q137836706",
-   "title": "Queen at Sea",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-30",
-   "genres": [
-    "Drama"
-   ],
-   "rt": "93%",
-   "imdb": "tt27541205",
-   "article": "Queen_at_Sea",
-   "about": "Queen at Sea is a 2026 drama film written and directed by Lance Hammer.",
-   "open": "thingswewatch://film?q=Q137836706"
   },
   {
    "id": "Q131935663",
@@ -652,38 +734,6 @@
    "article": "Musk_(film)",
    "about": "Musk is a 2026 documentary film directed by Alex Gibney.",
    "open": "thingswewatch://film?q=Q117253374"
-  },
-  {
-   "id": "Q136706560",
-   "title": "Behemoth!",
-   "year": 2026,
-   "status": "soon",
-   "opened": "2026-12-04",
-   "genres": [
-    "Drama"
-   ],
-   "rt": "82%",
-   "imdb": "tt36415529",
-   "article": "Behemoth!",
-   "about": "Behemoth!",
-   "open": "thingswewatch://film?q=Q136706560"
-  },
-  {
-   "id": "Q131381634",
-   "title": "The Gallerist",
-   "year": 2026,
-   "status": "soon",
-   "opened": "2026-12-04",
-   "minutes": 94,
-   "genres": [
-    "Thriller",
-    "Black comedy"
-   ],
-   "rt": "54%",
-   "imdb": "tt34382912",
-   "article": "The_Gallerist_(film)",
-   "about": "The Gallerist is a 2026 American dark comedy thriller film directed by Cathy Yan and starring Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli XCX, Zach Galifianakis, Da'Vine Joy Randolph, and Catherine Zeta-Jones.",
-   "open": "thingswewatch://film?q=Q131381634"
   },
   {
    "id": "Q136391219",
@@ -759,13 +809,13 @@
    "opened": "2026-12-25",
    "genres": [
     "Drama",
-    "Comedy",
-    "Biographical"
+    "Biographical",
+    "Comedy"
    ],
    "rt": "95%",
    "imdb": "tt37171180",
    "article": "Artificial_(2026_film)",
-   "about": "Artificial is a 2026 biographical comedy-drama film directed and co-produced by Luca Guadagnino and written by Simon Rich.",
+   "about": "Artificial is a 2026 biographical film directed and co-produced by Luca Guadagnino and written by Simon Rich.",
    "open": "thingswewatch://film?q=Q135267913"
   },
   {
@@ -776,9 +826,9 @@
    "opened": "2027-01-01",
    "mpa": "R",
    "genres": [
-    "Horror",
+    "Mystery",
     "Thriller",
-    "Mystery"
+    "Horror"
    ],
    "imdb": "tt34378250",
    "article": "Pendulum_(2027_film)",
