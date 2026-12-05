@@ -4,7 +4,7 @@
  "name": "Albuquerque",
  "state": "NM",
  "tz": "America/Denver",
- "built": "2026-12-04T12:15",
+ "built": "2026-12-05T11:50",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -191,30 +191,13 @@
    "genres": [
     "Drama",
     "Action",
-    "Adventure"
+    "Science fiction"
    ],
    "rt": "74%",
    "imdb": "tt32558705",
    "article": "The_Hunger_Games:_Sunrise_on_the_Reaping",
    "about": "The Hunger Games: Sunrise on the Reaping is a 2026 American dystopian film produced and directed by Francis Lawrence from a screenplay by Billy Ray and Michael Lesslie.",
    "open": "thingswewatch://film?q=Q126390739"
-  },
-  {
-   "id": "Q137652478",
-   "title": "Fjord",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-23",
-   "minutes": 146,
-   "mpa": "R",
-   "genres": [
-    "Drama"
-   ],
-   "rt": "91%",
-   "imdb": "tt35410859",
-   "article": "Fjord_(film)",
-   "about": "Fjord is a 2026 legal thriller family drama film written, directed and co-produced by Cristian Mungiu.",
-   "open": "thingswewatch://film?q=Q137652478"
   },
   {
    "id": "Q134548431",
@@ -226,8 +209,8 @@
    "mpa": "R",
    "genres": [
     "Drama",
-    "Historical",
-    "LGBTQ-related"
+    "LGBTQ-related",
+    "Historical"
    ],
    "rt": "86%",
    "imdb": "tt35511966",
@@ -287,34 +270,16 @@
    "open": "thingswewatch://film?q=Q135713425"
   },
   {
-   "id": "Q124409386",
-   "title": "Klara and the Sun",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-23",
-   "minutes": 116,
-   "mpa": "PG-13",
-   "genres": [
-    "Drama",
-    "Science fiction",
-    "Dystopian"
-   ],
-   "rt": "25%",
-   "imdb": "tt14371256",
-   "article": "Klara_and_the_Sun_(film)",
-   "about": "Klara and the Sun is a 2026 dystopian science fiction film directed by Taika Waititi and adapted by Waititi and Dahvi Waller from Kazuo Ishiguro's 2021 novel.",
-   "open": "thingswewatch://film?q=Q124409386"
-  },
-  {
    "id": "Q134236545",
    "title": "The Further Mis-Adventures of Cliff Booth",
    "year": 2026,
    "status": "now",
    "opened": "2026-11-25",
    "minutes": 140,
+   "mpa": "R",
    "genres": [
-    "Crime drama",
-    "Comedy drama"
+    "Comedy drama",
+    "Crime drama"
    ],
    "imdb": "tt36408401",
    "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
@@ -332,7 +297,7 @@
    "genres": [
     "Drama",
     "Action",
-    "Horror"
+    "Science fiction"
    ],
    "rt": "90%",
    "imdb": "tt34384661",
@@ -341,22 +306,21 @@
    "open": "thingswewatch://film?q=Q136700760"
   },
   {
-   "id": "Q137843740",
-   "title": "Possible Love",
+   "id": "Q137826900",
+   "title": "The Mosquito Bowl",
    "year": 2026,
    "status": "now",
-   "opened": "2026-10-23",
-   "minutes": 165,
-   "mpa": "R",
+   "opened": "2026-10-30",
    "genres": [
-    "Drama",
-    "Romance"
+    "Action",
+    "Historical",
+    "Sport"
    ],
-   "rt": "97%",
-   "imdb": "tt37803364",
-   "article": "Possible_Love",
-   "about": "Possible Love (Korean: 가능한 사랑) is a 2026 drama film directed by Lee Chang-dong, from a screenplay he co-wrote with Oh Jung-mi.",
-   "open": "thingswewatch://film?q=Q137843740"
+   "rt": "40%",
+   "imdb": "tt36413910",
+   "article": "The_Mosquito_Bowl",
+   "about": "The Mosquito Bowl is a 2026 American war film directed, co-written, and produced by Peter Berg for Netflix.",
+   "open": "thingswewatch://film?q=Q137826900"
   },
   {
    "id": "Q128502486",
@@ -375,23 +339,6 @@
    "article": "Josephine_(2026_film)",
    "about": "Josephine is a 2026 American psychological drama film written, directed, and produced by Beth de Araújo.",
    "open": "thingswewatch://film?q=Q128502486"
-  },
-  {
-   "id": "Q137826900",
-   "title": "The Mosquito Bowl",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-30",
-   "genres": [
-    "Action",
-    "Sport",
-    "Historical"
-   ],
-   "rt": "40%",
-   "imdb": "tt36413910",
-   "article": "The_Mosquito_Bowl",
-   "about": "The Mosquito Bowl is a 2026 American war film directed, co-written, and produced by Peter Berg for Netflix.",
-   "open": "thingswewatch://film?q=Q137826900"
   },
   {
    "id": "Q136108814",
@@ -414,7 +361,7 @@
    "title": "Wicker",
    "year": 2026,
    "status": "now",
-   "opened": "2026-10-23",
+   "opened": "2026-10-30",
    "minutes": 105,
    "mpa": "R",
    "genres": [
@@ -489,7 +436,7 @@
    "rt": "98%",
    "imdb": "tt38058097",
    "article": "Club_Kid_(film)",
-   "about": "Club Kid is a 2026 American comedy-drama film written, directed, and starring Jordan Firstman, in his feature directorial debut.",
+   "about": "Club Kid is a 2026 American independent comedy-drama film written, directed, and starring Jordan Firstman, in his feature directorial debut.",
    "open": "thingswewatch://film?q=Q139042812"
   },
   {
@@ -509,23 +456,6 @@
    "open": "thingswewatch://film?q=Q137722359"
   },
   {
-   "id": "Q134114136",
-   "title": "The Only Living Pickpocket In New York",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-23",
-   "minutes": 88,
-   "mpa": "R",
-   "genres": [
-    "Crime"
-   ],
-   "rt": "98%",
-   "imdb": "tt36482679",
-   "article": "The_Only_Living_Pickpocket_in_New_York",
-   "about": "The Only Living Pickpocket in New York is a 2026 American crime thriller film written and directed by Noah Segan.",
-   "open": "thingswewatch://film?q=Q134114136"
-  },
-  {
    "id": "Q129998561",
    "title": "The Man with the Bag",
    "year": 2026,
@@ -540,24 +470,6 @@
    "article": "The_Man_with_the_Bag_(film)",
    "about": "The Man with the Bag is a 2026 American Christmas adventure comedy film directed by Adam Shankman and written by Allan Rice.",
    "open": "thingswewatch://film?q=Q129998561"
-  },
-  {
-   "id": "Q140673920",
-   "title": "Ali G: Who Iz I?",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-23",
-   "minutes": 89,
-   "mpa": "R",
-   "genres": [
-    "Comedy",
-    "Mockumentary",
-    "Satirical"
-   ],
-   "imdb": "tt43655467",
-   "article": "Ali_G:_Who_Iz_I?",
-   "about": "Ali G: Who Iz I?",
-   "open": "thingswewatch://film?q=Q140673920"
   },
   {
    "id": "Q136757568",
@@ -581,8 +493,8 @@
    "status": "now",
    "opened": "2026-11-18",
    "genres": [
-    "Romantic comedy",
-    "Christmas"
+    "Christmas",
+    "Romantic comedy"
    ],
    "imdb": "tt6611324",
    "article": "Guarding_Stars",
@@ -686,23 +598,6 @@
    "open": "thingswewatch://film?q=Q134545992"
   },
   {
-   "id": "Q131935663",
-   "title": "A Talent for Murder",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-23",
-   "minutes": 106,
-   "mpa": "R",
-   "genres": [
-    "Thriller"
-   ],
-   "rt": "78%",
-   "imdb": "tt14129116",
-   "article": "A_Talent_for_Murder_(2026_film)",
-   "about": "A Talent for Murder is a 2026 thriller film about acclaimed novelist Patricia Highsmith, directed by Anton Corbijn and adapted by Joanna Murray-Smith from her 2014 play Switzerland.",
-   "open": "thingswewatch://film?q=Q131935663"
-  },
-  {
    "id": "Q129814796",
    "title": "Way of the Warrior Kid",
    "year": 2026,
@@ -717,23 +612,6 @@
    "article": "Way_of_the_Warrior_Kid",
    "about": "Way of the Warrior Kid is a 2026 American drama film directed by McG and written by Will Staples.",
    "open": "thingswewatch://film?q=Q129814796"
-  },
-  {
-   "id": "Q117253374",
-   "title": "Musk",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-23",
-   "minutes": 225,
-   "mpa": "R",
-   "genres": [
-    "Documentary"
-   ],
-   "rt": "95%",
-   "imdb": "tt27041231",
-   "article": "Musk_(film)",
-   "about": "Musk is a 2026 documentary film directed by Alex Gibney.",
-   "open": "thingswewatch://film?q=Q117253374"
   },
   {
    "id": "Q136391219",
@@ -798,7 +676,7 @@
    ],
    "imdb": "tt34718200",
    "article": "The_Debut_(2026_film)",
-   "about": "The Debut is a 2026 American musical comedy-drama film written, co-produced and directed by Jesse Eisenberg.",
+   "about": "The Debut is a 2026 American musical comedy-drama film written, directed, and co-produced by Jesse Eisenberg.",
    "open": "thingswewatch://film?q=Q133885802"
   },
   {
@@ -809,8 +687,8 @@
    "opened": "2026-12-25",
    "genres": [
     "Drama",
-    "Biographical",
-    "Comedy"
+    "Comedy",
+    "Biographical"
    ],
    "rt": "95%",
    "imdb": "tt37171180",
@@ -826,9 +704,9 @@
    "opened": "2027-01-01",
    "mpa": "R",
    "genres": [
+    "Horror",
     "Mystery",
-    "Thriller",
-    "Horror"
+    "Thriller"
    ],
    "imdb": "tt34378250",
    "article": "Pendulum_(2027_film)",
