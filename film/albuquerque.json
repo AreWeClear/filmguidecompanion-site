@@ -4,7 +4,7 @@
  "name": "Albuquerque",
  "state": "NM",
  "tz": "America/Denver",
- "built": "2026-12-05T11:50",
+ "built": "2026-12-06T11:46",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -209,8 +209,8 @@
    "mpa": "R",
    "genres": [
     "Drama",
-    "LGBTQ-related",
-    "Historical"
+    "Historical",
+    "LGBTQ-related"
    ],
    "rt": "86%",
    "imdb": "tt35511966",
@@ -297,7 +297,7 @@
    "genres": [
     "Drama",
     "Action",
-    "Science fiction"
+    "Horror"
    ],
    "rt": "90%",
    "imdb": "tt34384661",
@@ -313,8 +313,8 @@
    "opened": "2026-10-30",
    "genres": [
     "Action",
-    "Historical",
-    "Sport"
+    "Sport",
+    "Historical"
    ],
    "rt": "40%",
    "imdb": "tt36413910",
@@ -357,6 +357,21 @@
    "open": "thingswewatch://film?q=Q136108814"
   },
   {
+   "id": "Q136706560",
+   "title": "Behemoth!",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-04",
+   "genres": [
+    "Drama"
+   ],
+   "rt": "82%",
+   "imdb": "tt36415529",
+   "article": "Behemoth!",
+   "about": "Behemoth!",
+   "open": "thingswewatch://film?q=Q136706560"
+  },
+  {
    "id": "Q136428321",
    "title": "Wicker",
    "year": 2026,
@@ -389,21 +404,6 @@
    "article": "How_to_Rob_a_Bank_(2026_film)",
    "about": "How to Rob a Bank is a 2026 American action comedy heist film directed by David Leitch and written by Mark Bianculli.",
    "open": "thingswewatch://film?q=Q134520822"
-  },
-  {
-   "id": "Q136706560",
-   "title": "Behemoth!",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-12-04",
-   "genres": [
-    "Drama"
-   ],
-   "rt": "82%",
-   "imdb": "tt36415529",
-   "article": "Behemoth!",
-   "about": "Behemoth!",
-   "open": "thingswewatch://film?q=Q136706560"
   },
   {
    "id": "Q131381634",
@@ -704,9 +704,9 @@
    "opened": "2027-01-01",
    "mpa": "R",
    "genres": [
-    "Horror",
     "Mystery",
-    "Thriller"
+    "Thriller",
+    "Horror"
    ],
    "imdb": "tt34378250",
    "article": "Pendulum_(2027_film)",
