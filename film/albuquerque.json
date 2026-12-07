@@ -4,7 +4,7 @@
  "name": "Albuquerque",
  "state": "NM",
  "tz": "America/Denver",
- "built": "2026-12-06T11:46",
+ "built": "2026-12-07T16:53",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -191,7 +191,7 @@
    "genres": [
     "Drama",
     "Action",
-    "Science fiction"
+    "Adventure"
    ],
    "rt": "74%",
    "imdb": "tt32558705",
@@ -215,7 +215,7 @@
    "rt": "86%",
    "imdb": "tt35511966",
    "article": "La_bola_negra",
-   "about": "La bola negra, also known as The Black Ball, is a 2026 drama film directed by Javier Calvo and Javier Ambrossi, from a screenplay they co-wrote with Alberto Conejero.",
+   "about": "La bola negra, also known as The Black Ball, is a 2026 queer epic drama film directed by Javier Calvo and Javier Ambrossi, from a screenplay they co-wrote with Alberto Conejero, inspired by the incomplete work by Federico García Lorca and Conejero's play La piedra oscura.",
    "open": "thingswewatch://film?q=Q134548431"
   },
   {
@@ -341,6 +341,21 @@
    "open": "thingswewatch://film?q=Q128502486"
   },
   {
+   "id": "Q136706560",
+   "title": "Behemoth!",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-04",
+   "genres": [
+    "Drama"
+   ],
+   "rt": "82%",
+   "imdb": "tt36415529",
+   "article": "Behemoth!",
+   "about": "Behemoth!",
+   "open": "thingswewatch://film?q=Q136706560"
+  },
+  {
    "id": "Q136108814",
    "title": "Violent Night 2",
    "year": 2026,
@@ -357,39 +372,6 @@
    "open": "thingswewatch://film?q=Q136108814"
   },
   {
-   "id": "Q136706560",
-   "title": "Behemoth!",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-12-04",
-   "genres": [
-    "Drama"
-   ],
-   "rt": "82%",
-   "imdb": "tt36415529",
-   "article": "Behemoth!",
-   "about": "Behemoth!",
-   "open": "thingswewatch://film?q=Q136706560"
-  },
-  {
-   "id": "Q136428321",
-   "title": "Wicker",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-30",
-   "minutes": 105,
-   "mpa": "R",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "rt": "94%",
-   "imdb": "tt29611136",
-   "article": "Wicker_(film)",
-   "about": "Wicker is a 2026 independent romantic fantasy comedy-drama film written and directed by Alex Huston Fischer and Eleanor Wilson, based on the short story \"The Wicker Husband\" by Ursula Wills.",
-   "open": "thingswewatch://film?q=Q136428321"
-  },
-  {
    "id": "Q134520822",
    "title": "How to Rob a Bank",
    "year": 2026,
@@ -404,6 +386,24 @@
    "article": "How_to_Rob_a_Bank_(2026_film)",
    "about": "How to Rob a Bank is a 2026 American action comedy heist film directed by David Leitch and written by Mark Bianculli.",
    "open": "thingswewatch://film?q=Q134520822"
+  },
+  {
+   "id": "Q136428321",
+   "title": "Wicker",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-30",
+   "minutes": 105,
+   "mpa": "R",
+   "genres": [
+    "Romance",
+    "Comedy"
+   ],
+   "rt": "94%",
+   "imdb": "tt29611136",
+   "article": "Wicker_(film)",
+   "about": "Wicker is a 2026 romantic fantasy comedy-drama film written and directed by Alex Huston Fischer and Eleanor Wilson, based on the short story \"The Wicker Husband\" by Ursula Wills.",
+   "open": "thingswewatch://film?q=Q136428321"
   },
   {
    "id": "Q131381634",
@@ -423,6 +423,22 @@
    "open": "thingswewatch://film?q=Q131381634"
   },
   {
+   "id": "Q137722359",
+   "title": "Elsinore",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-20",
+   "genres": [
+    "Drama",
+    "Biographical"
+   ],
+   "rt": "88%",
+   "imdb": "tt37363222",
+   "article": "Elsinore_(film)",
+   "about": "Elsinore is a 2026 biographical drama film directed by Simon Stone and written by Stephen Beresford.",
+   "open": "thingswewatch://film?q=Q137722359"
+  },
+  {
    "id": "Q139042812",
    "title": "Club Kid",
    "year": 2026,
@@ -438,22 +454,6 @@
    "article": "Club_Kid_(film)",
    "about": "Club Kid is a 2026 American independent comedy-drama film written, directed, and starring Jordan Firstman, in his feature directorial debut.",
    "open": "thingswewatch://film?q=Q139042812"
-  },
-  {
-   "id": "Q137722359",
-   "title": "Elsinore",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-20",
-   "genres": [
-    "Drama",
-    "Biographical"
-   ],
-   "rt": "88%",
-   "imdb": "tt37363222",
-   "article": "Elsinore_(film)",
-   "about": "Elsinore is a 2026 biographical drama film directed by Simon Stone and written by Stephen Beresford.",
-   "open": "thingswewatch://film?q=Q137722359"
   },
   {
    "id": "Q129998561",
@@ -478,8 +478,8 @@
    "status": "now",
    "opened": "2026-11-13",
    "genres": [
-    "Thriller",
-    "Mystery"
+    "Mystery",
+    "Thriller"
    ],
    "imdb": "tt38213251",
    "article": "Heartland_(2026_film)",
@@ -493,8 +493,8 @@
    "status": "now",
    "opened": "2026-11-18",
    "genres": [
-    "Christmas",
-    "Romantic comedy"
+    "Romantic comedy",
+    "Christmas"
    ],
    "imdb": "tt6611324",
    "article": "Guarding_Stars",
@@ -549,22 +549,6 @@
    "open": "thingswewatch://film?q=Q137836706"
   },
   {
-   "id": "Q132240256",
-   "title": "The Mongoose",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-30",
-   "minutes": 98,
-   "mpa": "R",
-   "genres": [
-    "Action"
-   ],
-   "imdb": "tt13611778",
-   "article": "The_Mongoose_(film)",
-   "about": "The Mongoose is a 2026 action thriller film written by Thompson Evans, directed by Mark Vanselow in his directorial debut and starring Liam Neeson, Marisa Tomei, Ving Rhames, and Michael Chiklis.",
-   "open": "thingswewatch://film?q=Q132240256"
-  },
-  {
    "id": "Q132168877",
    "title": "November 1963",
    "year": 2026,
@@ -582,20 +566,20 @@
    "open": "thingswewatch://film?q=Q132168877"
   },
   {
-   "id": "Q134545992",
-   "title": "Hershey",
+   "id": "Q132240256",
+   "title": "The Mongoose",
    "year": 2026,
    "status": "now",
-   "opened": "2026-11-25",
-   "mpa": "PG",
+   "opened": "2026-10-30",
+   "minutes": 98,
+   "mpa": "R",
    "genres": [
-    "Drama",
-    "Biographical"
+    "Action"
    ],
-   "imdb": "tt17055444",
-   "article": "Hershey_(film)",
-   "about": "Hershey is a 2026 American biographical drama film directed by Mark Waters and written by Sharon Paul and Timothy Michael Hayes and produced by The Hershey Company and Angel Studios.",
-   "open": "thingswewatch://film?q=Q134545992"
+   "imdb": "tt13611778",
+   "article": "The_Mongoose_(film)",
+   "about": "The Mongoose is a 2026 action thriller film written by Thompson Evans, directed by Mark Vanselow in his directorial debut and starring Liam Neeson, Marisa Tomei, Ving Rhames, and Michael Chiklis.",
+   "open": "thingswewatch://film?q=Q132240256"
   },
   {
    "id": "Q129814796",
@@ -612,6 +596,22 @@
    "article": "Way_of_the_Warrior_Kid",
    "about": "Way of the Warrior Kid is a 2026 American drama film directed by McG and written by Will Staples.",
    "open": "thingswewatch://film?q=Q129814796"
+  },
+  {
+   "id": "Q134545992",
+   "title": "Hershey",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-25",
+   "mpa": "PG",
+   "genres": [
+    "Drama",
+    "Biographical"
+   ],
+   "imdb": "tt17055444",
+   "article": "Hershey_(film)",
+   "about": "Hershey is a 2026 American biographical drama film directed by Mark Waters and written by Sharon Paul and Timothy Michael Hayes and produced by The Hershey Company and Angel Studios.",
+   "open": "thingswewatch://film?q=Q134545992"
   },
   {
    "id": "Q136391219",
@@ -704,9 +704,9 @@
    "opened": "2027-01-01",
    "mpa": "R",
    "genres": [
+    "Horror",
     "Mystery",
-    "Thriller",
-    "Horror"
+    "Thriller"
    ],
    "imdb": "tt34378250",
    "article": "Pendulum_(2027_film)",
