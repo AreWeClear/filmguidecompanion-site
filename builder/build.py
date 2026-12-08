@@ -144,7 +144,7 @@ def theaters(c):
         formats = [f for f in ("IMAX", "DOLBY", "4DX", "SCREENX") if f in blob]
         out.append({
             "id": "osm-" + osm, "name": name, "address": address,
-            "lat": round(lat, 5), "lon": round(lon, 5),
+            "lat": round(lat, 5), "lon": round(lon, 5), "tz": c["tz"],
             "miles": round(miles(c["lat"], c["lon"], lat, lon), 1),
             "website": t.get("website") or t.get("contact:website"),
             "screens": int(t["screen"]) if t.get("screen", "").isdigit() else None,

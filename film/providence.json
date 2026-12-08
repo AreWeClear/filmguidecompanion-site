@@ -4,7 +4,7 @@
  "name": "Providence",
  "state": "RI",
  "tz": "America/New_York",
- "built": "2026-12-07T18:54",
+ "built": "2026-12-08T00:42",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -18,6 +18,7 @@
    "address": "10 Providence Place, Providence",
    "lat": 41.82676,
    "lon": -71.41671,
+   "tz": "America/New_York",
    "miles": 0.3,
    "website": "https://www.showcasecinemas.com/theater-info/providence-place-cinemas-16-and-imax",
    "screens": 16,
@@ -33,6 +34,7 @@
    "name": "Avon Cinema",
    "lat": 41.82886,
    "lon": -71.40088,
+   "tz": "America/New_York",
    "miles": 0.7,
    "showtimes_url": "https://www.google.com/search?q=Avon%20Cinema%20Providence%20showtimes",
    "fandango_url": "https://www.fandango.com/search?q=Avon%20Cinema&mode=theaters",
@@ -43,6 +45,7 @@
    "name": "Apple Cinemas",
    "lat": 41.72203,
    "lon": -71.47314,
+   "tz": "America/New_York",
    "miles": 7.7,
    "showtimes_url": "https://www.google.com/search?q=Apple%20Cinemas%20Providence%20showtimes",
    "fandango_url": "https://www.fandango.com/search?q=Apple%20Cinemas&mode=theaters",
@@ -54,6 +57,7 @@
    "address": "640 South Washington Street",
    "lat": 41.95422,
    "lon": -71.34192,
+   "tz": "America/New_York",
    "miles": 9.7,
    "website": "https://www.showcasecinemas.com/showtimes/north-attleboro/ma/showcase-cinemas-north-attleboro",
    "screens": 12,
@@ -67,6 +71,7 @@
    "address": "Route 146, North Smithfield",
    "lat": 41.95672,
    "lon": -71.49253,
+   "tz": "America/New_York",
    "miles": 10.0,
    "website": "https://www.yourneighborhoodtheatre.com/theaters.php?ID=7312",
    "drive_in": true,
@@ -80,6 +85,7 @@
    "address": "207 Swansea Mall Drive, Swansea",
    "lat": 41.75254,
    "lon": -71.21238,
+   "tz": "America/New_York",
    "miles": 11.4,
    "website": "https://www.regmovies.com/theatres/regal-swansea/0685",
    "showtimes_url": "https://www.google.com/search?q=Regal%20Swansea%20Swansea%20showtimes",
@@ -92,6 +98,7 @@
    "address": "652 East Washington Street, North Attleborough",
    "lat": 41.98425,
    "lon": -71.32973,
+   "tz": "America/New_York",
    "miles": 11.9,
    "showtimes_url": "https://www.google.com/search?q=Route%20One%20Cinema%20Pub%20North%20Attleborough%20showtimes",
    "fandango_url": "https://www.fandango.com/search?q=Route%20One%20Cinema%20Pub&mode=theaters",
@@ -102,6 +109,7 @@
    "name": "Showcase Theaters Warwick",
    "lat": 41.66404,
    "lon": -71.49576,
+   "tz": "America/New_York",
    "miles": 11.9,
    "showtimes_url": "https://www.google.com/search?q=Showcase%20Theaters%20Warwick%20Providence%20showtimes",
    "fandango_url": "https://www.fandango.com/search?q=Showcase%20Theaters%20Warwick&mode=theaters",
@@ -138,8 +146,8 @@
    "mpa": "R",
    "genres": [
     "Drama",
-    "Historical",
-    "LGBTQ-related"
+    "LGBTQ-related",
+    "Historical"
    ],
    "rt": "86%",
    "imdb": "tt35511966",
@@ -235,6 +243,21 @@
    "open": "thingswewatch://film?q=Q136700760"
   },
   {
+   "id": "Q136706560",
+   "title": "Behemoth!",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-04",
+   "genres": [
+    "Drama"
+   ],
+   "rt": "82%",
+   "imdb": "tt36415529",
+   "article": "Behemoth!",
+   "about": "Behemoth!",
+   "open": "thingswewatch://film?q=Q136706560"
+  },
+  {
    "id": "Q137826900",
    "title": "The Mosquito Bowl",
    "year": 2026,
@@ -270,19 +293,22 @@
    "open": "thingswewatch://film?q=Q128502486"
   },
   {
-   "id": "Q136706560",
-   "title": "Behemoth!",
+   "id": "Q136428321",
+   "title": "Wicker",
    "year": 2026,
    "status": "now",
-   "opened": "2026-12-04",
+   "opened": "2026-10-30",
+   "minutes": 105,
+   "mpa": "R",
    "genres": [
-    "Drama"
+    "Comedy",
+    "Romance"
    ],
-   "rt": "82%",
-   "imdb": "tt36415529",
-   "article": "Behemoth!",
-   "about": "Behemoth!",
-   "open": "thingswewatch://film?q=Q136706560"
+   "rt": "94%",
+   "imdb": "tt29611136",
+   "article": "Wicker_(film)",
+   "about": "Wicker is a 2026 romantic fantasy comedy-drama film written and directed by Alex Huston Fischer and Eleanor Wilson, based on the short story \"The Wicker Husband\" by Ursula Wills.",
+   "open": "thingswewatch://film?q=Q136428321"
   },
   {
    "id": "Q136108814",
@@ -317,24 +343,6 @@
    "open": "thingswewatch://film?q=Q134520822"
   },
   {
-   "id": "Q136428321",
-   "title": "Wicker",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-30",
-   "minutes": 105,
-   "mpa": "R",
-   "genres": [
-    "Romance",
-    "Comedy"
-   ],
-   "rt": "94%",
-   "imdb": "tt29611136",
-   "article": "Wicker_(film)",
-   "about": "Wicker is a 2026 romantic fantasy comedy-drama film written and directed by Alex Huston Fischer and Eleanor Wilson, based on the short story \"The Wicker Husband\" by Ursula Wills.",
-   "open": "thingswewatch://film?q=Q136428321"
-  },
-  {
    "id": "Q131381634",
    "title": "The Gallerist",
    "year": 2026,
@@ -342,13 +350,13 @@
    "opened": "2026-12-04",
    "minutes": 94,
    "genres": [
-    "Thriller",
-    "Black comedy"
+    "Black comedy",
+    "Thriller"
    ],
    "rt": "54%",
    "imdb": "tt34382912",
    "article": "The_Gallerist_(film)",
-   "about": "The Gallerist is a 2026 American dark comedy thriller film directed by Cathy Yan and starring Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli XCX, Zach Galifianakis, Da'Vine Joy Randolph, and Catherine Zeta-Jones.",
+   "about": "The Gallerist is a 2026 American dark comedy thriller film directed by Cathy Yan and starring Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli XCX, Youssef Kerkour, Zach Galifianakis, Da'Vine Joy Randolph, and Catherine Zeta-Jones.",
    "open": "thingswewatch://film?q=Q131381634"
   },
   {
@@ -376,7 +384,8 @@
    "minutes": 121,
    "mpa": "R",
    "genres": [
-    "Drama"
+    "Drama",
+    "Independent"
    ],
    "rt": "98%",
    "imdb": "tt38058097",
@@ -422,8 +431,8 @@
    "status": "now",
    "opened": "2026-11-18",
    "genres": [
-    "Romantic comedy",
-    "Christmas"
+    "Christmas",
+    "Romantic comedy"
    ],
    "imdb": "tt6611324",
    "article": "Guarding_Stars",
@@ -478,6 +487,22 @@
    "open": "thingswewatch://film?q=Q137836706"
   },
   {
+   "id": "Q132240256",
+   "title": "The Mongoose",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-30",
+   "minutes": 98,
+   "mpa": "R",
+   "genres": [
+    "Action"
+   ],
+   "imdb": "tt13611778",
+   "article": "The_Mongoose_(film)",
+   "about": "The Mongoose is a 2026 action thriller film written by Thompson Evans, directed by Mark Vanselow in his directorial debut and starring Liam Neeson, Marisa Tomei, Ving Rhames, and Michael Chiklis.",
+   "open": "thingswewatch://film?q=Q132240256"
+  },
+  {
    "id": "Q132168877",
    "title": "November 1963",
    "year": 2026,
@@ -493,22 +518,6 @@
    "article": "November_1963_(film)",
    "about": "November 1963 is a 2026 biographical historical crime drama film directed by Roland Joffé about the assassination of John F. Kennedy, and alleged involvement of the Chicago Outfit.",
    "open": "thingswewatch://film?q=Q132168877"
-  },
-  {
-   "id": "Q132240256",
-   "title": "The Mongoose",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-30",
-   "minutes": 98,
-   "mpa": "R",
-   "genres": [
-    "Action"
-   ],
-   "imdb": "tt13611778",
-   "article": "The_Mongoose_(film)",
-   "about": "The Mongoose is a 2026 action thriller film written by Thompson Evans, directed by Mark Vanselow in his directorial debut and starring Liam Neeson, Marisa Tomei, Ving Rhames, and Michael Chiklis.",
-   "open": "thingswewatch://film?q=Q132240256"
   },
   {
    "id": "Q129814796",

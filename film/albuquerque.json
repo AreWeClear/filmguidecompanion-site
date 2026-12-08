@@ -4,7 +4,7 @@
  "name": "Albuquerque",
  "state": "NM",
  "tz": "America/Denver",
- "built": "2026-12-07T16:53",
+ "built": "2026-12-07T22:40",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -18,6 +18,7 @@
    "address": "1801 Mountain Road Northwest, Albuquerque",
    "lat": 35.09824,
    "lon": -106.66607,
+   "tz": "America/Denver",
    "miles": 1.3,
    "website": "https://www.nmnaturalhistory.org/",
    "showtimes_url": "https://www.google.com/search?q=DynaTheater%20Albuquerque%20showtimes",
@@ -29,6 +30,7 @@
    "name": "ASUNM Southwest Film Center",
    "lat": 35.08352,
    "lon": -106.61995,
+   "tz": "America/Denver",
    "miles": 1.7,
    "showtimes_url": "https://www.google.com/search?q=ASUNM%20Southwest%20Film%20Center%20Albuquerque%20showtimes",
    "fandango_url": "https://www.fandango.com/search?q=ASUNM%20Southwest%20Film%20Center&mode=theaters",
@@ -40,6 +42,7 @@
    "address": "3405 Central Avenue Northeast, Albuquerque",
    "lat": 35.08026,
    "lon": -106.60669,
+   "tz": "America/Denver",
    "miles": 2.5,
    "website": "https://www.guildcinema.com/",
    "screens": 1,
@@ -53,6 +56,7 @@
    "address": "4901 Pan American Freeway, Albuquerque",
    "lat": 35.14165,
    "lon": -106.60233,
+   "tz": "America/Denver",
    "miles": 4.8,
    "website": "https://www.cinemark.com/new-mexico/century-rio-24-plex-and-xd",
    "screens": 24,
@@ -66,6 +70,7 @@
    "address": "4591 San Mateo Boulevard Northeast, Albuquerque",
    "lat": 35.13528,
    "lon": -106.58958,
+   "tz": "America/Denver",
    "miles": 4.9,
    "website": "https://www.iconcinemas.com/",
    "screens": 8,
@@ -79,6 +84,7 @@
    "address": "2100 Louisiana Boulevard Northeast, Albuquerque",
    "lat": 35.09764,
    "lon": -106.56179,
+   "tz": "America/Denver",
    "miles": 5.1,
    "website": "https://www.regmovies.com/theaters/regal-winrock-stadium-16-imax-rpx/C00764765603",
    "screens": 16,
@@ -95,6 +101,7 @@
    "address": "3236 La Orilla Road Northwest, Albuquerque",
    "lat": 35.15883,
    "lon": -106.68157,
+   "tz": "America/Denver",
    "miles": 5.4,
    "website": "https://www.flixbrewhouse.com/albuquerque",
    "showtimes_url": "https://www.google.com/search?q=Flix%20Brewhouse%20Albuquerque%20showtimes",
@@ -107,6 +114,7 @@
    "address": "3810 Las Estancias Way Southwest, Albuquerque",
    "lat": 35.02132,
    "lon": -106.71116,
+   "tz": "America/Denver",
    "miles": 5.6,
    "website": "https://www.amctheatres.com/movie-theatres/albuquerque-nm/amc-classic-albuquerque-12",
    "screens": 12,
@@ -123,6 +131,7 @@
    "address": "8202 G Avenue Southeast",
    "lat": 35.05414,
    "lon": -106.55495,
+   "tz": "America/Denver",
    "miles": 5.8,
    "showtimes_url": "https://www.google.com/search?q=FSS%20Movie%20Theater%20Albuquerque%20showtimes",
    "fandango_url": "https://www.fandango.com/search?q=FSS%20Movie%20Theater&mode=theaters",
@@ -133,6 +142,7 @@
    "name": "Regal UA Cottonwood",
    "lat": 35.19854,
    "lon": -106.65591,
+   "tz": "America/Denver",
    "miles": 7.9,
    "website": "https://www.regmovies.com/theatres/regal-ua-cottonwood/1307",
    "screens": 16,
@@ -146,6 +156,7 @@
    "address": "13120 Central Avenue Southeast, Albuquerque",
    "lat": 35.06736,
    "lon": -106.50122,
+   "tz": "America/Denver",
    "miles": 8.5,
    "website": "http://albuquerque.iconcinemas.com/",
    "screens": 11,
@@ -159,6 +170,7 @@
    "address": "12921 Indian School Road Northeast, Albuquerque",
    "lat": 35.09628,
    "lon": -106.49934,
+   "tz": "America/Denver",
    "miles": 8.6,
    "website": "https://flixbrewhouse.com/theaters/g04gz-flix-brewhouse-albuquerque-tramway/",
    "screens": 7,
@@ -172,6 +184,7 @@
    "address": "1000 Commercial Drive Southeast, Rio Rancho",
    "lat": 35.2399,
    "lon": -106.69964,
+   "tz": "America/Denver",
    "miles": 11.1,
    "screens": 14,
    "showtimes_url": "https://www.google.com/search?q=Rio%20Rancho%20Premiere%20Rio%20Rancho%20showtimes",
@@ -209,8 +222,8 @@
    "mpa": "R",
    "genres": [
     "Drama",
-    "Historical",
-    "LGBTQ-related"
+    "LGBTQ-related",
+    "Historical"
    ],
    "rt": "86%",
    "imdb": "tt35511966",
@@ -306,6 +319,21 @@
    "open": "thingswewatch://film?q=Q136700760"
   },
   {
+   "id": "Q136706560",
+   "title": "Behemoth!",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-04",
+   "genres": [
+    "Drama"
+   ],
+   "rt": "82%",
+   "imdb": "tt36415529",
+   "article": "Behemoth!",
+   "about": "Behemoth!",
+   "open": "thingswewatch://film?q=Q136706560"
+  },
+  {
    "id": "Q137826900",
    "title": "The Mosquito Bowl",
    "year": 2026,
@@ -341,19 +369,22 @@
    "open": "thingswewatch://film?q=Q128502486"
   },
   {
-   "id": "Q136706560",
-   "title": "Behemoth!",
+   "id": "Q136428321",
+   "title": "Wicker",
    "year": 2026,
    "status": "now",
-   "opened": "2026-12-04",
+   "opened": "2026-10-30",
+   "minutes": 105,
+   "mpa": "R",
    "genres": [
-    "Drama"
+    "Comedy",
+    "Romance"
    ],
-   "rt": "82%",
-   "imdb": "tt36415529",
-   "article": "Behemoth!",
-   "about": "Behemoth!",
-   "open": "thingswewatch://film?q=Q136706560"
+   "rt": "94%",
+   "imdb": "tt29611136",
+   "article": "Wicker_(film)",
+   "about": "Wicker is a 2026 romantic fantasy comedy-drama film written and directed by Alex Huston Fischer and Eleanor Wilson, based on the short story \"The Wicker Husband\" by Ursula Wills.",
+   "open": "thingswewatch://film?q=Q136428321"
   },
   {
    "id": "Q136108814",
@@ -388,24 +419,6 @@
    "open": "thingswewatch://film?q=Q134520822"
   },
   {
-   "id": "Q136428321",
-   "title": "Wicker",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-30",
-   "minutes": 105,
-   "mpa": "R",
-   "genres": [
-    "Romance",
-    "Comedy"
-   ],
-   "rt": "94%",
-   "imdb": "tt29611136",
-   "article": "Wicker_(film)",
-   "about": "Wicker is a 2026 romantic fantasy comedy-drama film written and directed by Alex Huston Fischer and Eleanor Wilson, based on the short story \"The Wicker Husband\" by Ursula Wills.",
-   "open": "thingswewatch://film?q=Q136428321"
-  },
-  {
    "id": "Q131381634",
    "title": "The Gallerist",
    "year": 2026,
@@ -413,13 +426,13 @@
    "opened": "2026-12-04",
    "minutes": 94,
    "genres": [
-    "Thriller",
-    "Black comedy"
+    "Black comedy",
+    "Thriller"
    ],
    "rt": "54%",
    "imdb": "tt34382912",
    "article": "The_Gallerist_(film)",
-   "about": "The Gallerist is a 2026 American dark comedy thriller film directed by Cathy Yan and starring Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli XCX, Zach Galifianakis, Da'Vine Joy Randolph, and Catherine Zeta-Jones.",
+   "about": "The Gallerist is a 2026 American dark comedy thriller film directed by Cathy Yan and starring Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli XCX, Youssef Kerkour, Zach Galifianakis, Da'Vine Joy Randolph, and Catherine Zeta-Jones.",
    "open": "thingswewatch://film?q=Q131381634"
   },
   {
@@ -447,7 +460,8 @@
    "minutes": 121,
    "mpa": "R",
    "genres": [
-    "Drama"
+    "Drama",
+    "Independent"
    ],
    "rt": "98%",
    "imdb": "tt38058097",
@@ -493,8 +507,8 @@
    "status": "now",
    "opened": "2026-11-18",
    "genres": [
-    "Romantic comedy",
-    "Christmas"
+    "Christmas",
+    "Romantic comedy"
    ],
    "imdb": "tt6611324",
    "article": "Guarding_Stars",
@@ -549,6 +563,22 @@
    "open": "thingswewatch://film?q=Q137836706"
   },
   {
+   "id": "Q132240256",
+   "title": "The Mongoose",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-10-30",
+   "minutes": 98,
+   "mpa": "R",
+   "genres": [
+    "Action"
+   ],
+   "imdb": "tt13611778",
+   "article": "The_Mongoose_(film)",
+   "about": "The Mongoose is a 2026 action thriller film written by Thompson Evans, directed by Mark Vanselow in his directorial debut and starring Liam Neeson, Marisa Tomei, Ving Rhames, and Michael Chiklis.",
+   "open": "thingswewatch://film?q=Q132240256"
+  },
+  {
    "id": "Q132168877",
    "title": "November 1963",
    "year": 2026,
@@ -564,22 +594,6 @@
    "article": "November_1963_(film)",
    "about": "November 1963 is a 2026 biographical historical crime drama film directed by Roland Joffé about the assassination of John F. Kennedy, and alleged involvement of the Chicago Outfit.",
    "open": "thingswewatch://film?q=Q132168877"
-  },
-  {
-   "id": "Q132240256",
-   "title": "The Mongoose",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-30",
-   "minutes": 98,
-   "mpa": "R",
-   "genres": [
-    "Action"
-   ],
-   "imdb": "tt13611778",
-   "article": "The_Mongoose_(film)",
-   "about": "The Mongoose is a 2026 action thriller film written by Thompson Evans, directed by Mark Vanselow in his directorial debut and starring Liam Neeson, Marisa Tomei, Ving Rhames, and Michael Chiklis.",
-   "open": "thingswewatch://film?q=Q132240256"
   },
   {
    "id": "Q129814796",
