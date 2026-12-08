@@ -4,7 +4,7 @@
  "name": "Providence",
  "state": "RI",
  "tz": "America/New_York",
- "built": "2026-12-08T00:42",
+ "built": "2026-12-08T16:59",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -128,7 +128,7 @@
    "genres": [
     "Drama",
     "Action",
-    "Adventure"
+    "Science fiction"
    ],
    "rt": "74%",
    "imdb": "tt32558705",
@@ -146,8 +146,8 @@
    "mpa": "R",
    "genres": [
     "Drama",
-    "LGBTQ-related",
-    "Historical"
+    "Historical",
+    "LGBTQ-related"
    ],
    "rt": "86%",
    "imdb": "tt35511966",
@@ -234,7 +234,7 @@
    "genres": [
     "Drama",
     "Action",
-    "Horror"
+    "Science fiction"
    ],
    "rt": "90%",
    "imdb": "tt34384661",
@@ -265,8 +265,8 @@
    "opened": "2026-10-30",
    "genres": [
     "Action",
-    "Sport",
-    "Historical"
+    "Historical",
+    "Sport"
    ],
    "rt": "40%",
    "imdb": "tt36413910",
@@ -350,8 +350,8 @@
    "opened": "2026-12-04",
    "minutes": 94,
    "genres": [
-    "Black comedy",
-    "Thriller"
+    "Thriller",
+    "Black comedy"
    ],
    "rt": "54%",
    "imdb": "tt34382912",
@@ -372,7 +372,7 @@
    "rt": "88%",
    "imdb": "tt37363222",
    "article": "Elsinore_(film)",
-   "about": "Elsinore is a 2026 biographical drama film directed by Simon Stone and written by Stephen Beresford.",
+   "about": "Elsinore is a 2026 biographical drama film about Scottish actor Ian Charleson (1949–1990), especially his performances as Hamlet at London's Royal National Theatre, in the last months of his life as he is dying from AIDS. Directed by Simon Stone and written by Stephen Beresford, the film stars Andrew Scott as Charleson and Olivia Colman as his doctor, Margaret Johnson.",
    "open": "thingswewatch://film?q=Q137722359"
   },
   {
@@ -410,21 +410,6 @@
    "open": "thingswewatch://film?q=Q129998561"
   },
   {
-   "id": "Q136757568",
-   "title": "Heartland",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-13",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "imdb": "tt38213251",
-   "article": "Heartland_(2026_film)",
-   "about": "Heartland is a 2026 American mystery thriller film written and directed by Shana Feste, and starring Jessica Chastain as a former country singer who returns to Nashville in search of her missing niece.",
-   "open": "thingswewatch://film?q=Q136757568"
-  },
-  {
    "id": "Q141189422",
    "title": "Guarding Stars",
    "year": 2026,
@@ -438,6 +423,21 @@
    "article": "Guarding_Stars",
    "about": "Guarding Stars is a 2026 American Christmas romantic comedy film directed by Elizabeth Allen Rosenbaum from a screenplay by Erin Cardillo, Richard Keith, Gina Matthews, and Grant Scharbo, based on the 2022 novel The Bodyguard by Katherine Center.",
    "open": "thingswewatch://film?q=Q141189422"
+  },
+  {
+   "id": "Q136757568",
+   "title": "Heartland",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-13",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "imdb": "tt38213251",
+   "article": "Heartland_(2026_film)",
+   "about": "Heartland is a 2026 American mystery thriller film written and directed by Shana Feste, and starring Jessica Chastain as a former country singer who returns to Nashville in search of her missing niece.",
+   "open": "thingswewatch://film?q=Q136757568"
   },
   {
    "id": "Q136502675",
@@ -625,8 +625,8 @@
    "opened": "2026-12-25",
    "genres": [
     "Drama",
-    "Comedy",
-    "Biographical"
+    "Biographical",
+    "Comedy"
    ],
    "rt": "95%",
    "imdb": "tt37171180",
@@ -643,8 +643,8 @@
    "mpa": "R",
    "genres": [
     "Horror",
-    "Mystery",
-    "Thriller"
+    "Thriller",
+    "Mystery"
    ],
    "imdb": "tt34378250",
    "article": "Pendulum_(2027_film)",
