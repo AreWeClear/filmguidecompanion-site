@@ -4,7 +4,7 @@
  "name": "Albuquerque",
  "state": "NM",
  "tz": "America/Denver",
- "built": "2026-12-08T14:59",
+ "built": "2026-12-09T17:58",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -204,7 +204,7 @@
    "genres": [
     "Drama",
     "Action",
-    "Science fiction"
+    "Adventure"
    ],
    "rt": "74%",
    "imdb": "tt32558705",
@@ -250,6 +250,22 @@
    "open": "thingswewatch://film?q=Q136524973"
   },
   {
+   "id": "Q135713425",
+   "title": "Focker-in-Law",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-25",
+   "minutes": 105,
+   "mpa": "PG-13",
+   "genres": [
+    "Comedy"
+   ],
+   "imdb": "tt34966140",
+   "article": "Focker_In-Law",
+   "about": "Focker In-Law is a 2026 American comedy film written and directed by John Hamburg from a story by Hamburg, Ilana Glazer, and Austen Earl.",
+   "open": "thingswewatch://film?q=Q135713425"
+  },
+  {
    "id": "Q136650058",
    "title": "Ebenezer",
    "year": 2026,
@@ -265,22 +281,6 @@
    "article": "Ebenezer_(2026_film)",
    "about": "Ebenezer (also known as Ebenezer: A Christmas Carol) is a 2026 Gothic film directed and co-edited by Ti West, and written by Nathaniel Halpern, based on the 1843 novel A Christmas Carol by Charles Dickens.",
    "open": "thingswewatch://film?q=Q136650058"
-  },
-  {
-   "id": "Q135713425",
-   "title": "Focker-in-Law",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-25",
-   "minutes": 105,
-   "mpa": "PG-13",
-   "genres": [
-    "Comedy"
-   ],
-   "imdb": "tt34966140",
-   "article": "Focker_In-Law",
-   "about": "Focker In-Law is a 2026 American comedy film written and directed by John Hamburg from a story by Hamburg, Ilana Glazer, and Austen Earl.",
-   "open": "thingswewatch://film?q=Q135713425"
   },
   {
    "id": "Q134236545",
@@ -310,7 +310,7 @@
    "genres": [
     "Drama",
     "Action",
-    "Science fiction"
+    "Horror"
    ],
    "rt": "90%",
    "imdb": "tt34384661",
@@ -341,32 +341,14 @@
    "opened": "2026-10-30",
    "genres": [
     "Action",
-    "Historical",
-    "Sport"
+    "Sport",
+    "Historical"
    ],
    "rt": "40%",
    "imdb": "tt36413910",
    "article": "The_Mosquito_Bowl",
    "about": "The Mosquito Bowl is a 2026 American war film directed, co-written, and produced by Peter Berg for Netflix.",
    "open": "thingswewatch://film?q=Q137826900"
-  },
-  {
-   "id": "Q128502486",
-   "title": "Josephine",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-20",
-   "minutes": 120,
-   "mpa": "R",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "rt": "96%",
-   "imdb": "tt32321285",
-   "article": "Josephine_(2026_film)",
-   "about": "Josephine is a 2026 American psychological drama film written, directed, and produced by Beth de Araújo.",
-   "open": "thingswewatch://film?q=Q128502486"
   },
   {
    "id": "Q136428321",
@@ -387,6 +369,24 @@
    "open": "thingswewatch://film?q=Q136428321"
   },
   {
+   "id": "Q128502486",
+   "title": "Josephine",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-20",
+   "minutes": 120,
+   "mpa": "R",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "rt": "96%",
+   "imdb": "tt32321285",
+   "article": "Josephine_(2026_film)",
+   "about": "Josephine is a 2026 American psychological drama film written, directed, and produced by Beth de Araújo.",
+   "open": "thingswewatch://film?q=Q128502486"
+  },
+  {
    "id": "Q136108814",
    "title": "Violent Night 2",
    "year": 2026,
@@ -394,8 +394,8 @@
    "opened": "2026-12-04",
    "mpa": "R",
    "genres": [
-    "Action comedy",
-    "Christmas"
+    "Christmas",
+    "Action comedy"
    ],
    "imdb": "tt32432428",
    "article": "Violent_Night_2",
@@ -470,6 +470,21 @@
    "open": "thingswewatch://film?q=Q139042812"
   },
   {
+   "id": "Q136757568",
+   "title": "Heartland",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-13",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "imdb": "tt38213251",
+   "article": "Heartland_(2026_film)",
+   "about": "Heartland is a 2026 American mystery thriller film written and directed by Shana Feste, and starring Jessica Chastain as a former country singer who returns to Nashville in search of her missing niece.",
+   "open": "thingswewatch://film?q=Q136757568"
+  },
+  {
    "id": "Q129998561",
    "title": "The Man with the Bag",
    "year": 2026,
@@ -477,8 +492,8 @@
    "opened": "2026-12-02",
    "mpa": "PG",
    "genres": [
-    "Action comedy",
-    "Christmas"
+    "Christmas",
+    "Action comedy"
    ],
    "imdb": "tt16995302",
    "article": "The_Man_with_the_Bag_(film)",
@@ -499,21 +514,6 @@
    "article": "Guarding_Stars",
    "about": "Guarding Stars is a 2026 American Christmas romantic comedy film directed by Elizabeth Allen Rosenbaum from a screenplay by Erin Cardillo, Richard Keith, Gina Matthews, and Grant Scharbo, based on the 2022 novel The Bodyguard by Katherine Center.",
    "open": "thingswewatch://film?q=Q141189422"
-  },
-  {
-   "id": "Q136757568",
-   "title": "Heartland",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-13",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "imdb": "tt38213251",
-   "article": "Heartland_(2026_film)",
-   "about": "Heartland is a 2026 American mystery thriller film written and directed by Shana Feste, and starring Jessica Chastain as a former country singer who returns to Nashville in search of her missing niece.",
-   "open": "thingswewatch://film?q=Q136757568"
   },
   {
    "id": "Q136502675",
@@ -628,6 +628,37 @@
    "open": "thingswewatch://film?q=Q134545992"
   },
   {
+   "id": "Q125822675",
+   "title": "Above the Below",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-04",
+   "genres": [
+    "Thriller",
+    "Survival"
+   ],
+   "imdb": "tt29634374",
+   "article": "Above_the_Below",
+   "about": "Above the Below is a 2026 survival thriller film co-directed by Idris Elba and Martin Owen.",
+   "open": "thingswewatch://film?q=Q125822675"
+  },
+  {
+   "id": "Q131144618",
+   "title": "Zero A. D.: The Birth of Christ",
+   "year": 2026,
+   "status": "soon",
+   "opened": "2026-12-11",
+   "genres": [
+    "Drama",
+    "Epic",
+    "Bible"
+   ],
+   "imdb": "tt34491649",
+   "article": "Zero_A._D.:_The_Birth_of_Christ",
+   "about": "Zero A. D.: The Birth of Christ is a 2026 American epic biblical drama film set during the Massacre of the Innocents as told in the Gospel of Matthew from the Bible.",
+   "open": "thingswewatch://film?q=Q131144618"
+  },
+  {
    "id": "Q136391219",
    "title": "Ink",
    "year": 2026,
@@ -701,8 +732,8 @@
    "opened": "2026-12-25",
    "genres": [
     "Drama",
-    "Biographical",
-    "Comedy"
+    "Comedy",
+    "Biographical"
    ],
    "rt": "95%",
    "imdb": "tt37171180",
@@ -719,8 +750,8 @@
    "mpa": "R",
    "genres": [
     "Horror",
-    "Thriller",
-    "Mystery"
+    "Mystery",
+    "Thriller"
    ],
    "imdb": "tt34378250",
    "article": "Pendulum_(2027_film)",
