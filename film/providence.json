@@ -4,7 +4,7 @@
  "name": "Providence",
  "state": "RI",
  "tz": "America/New_York",
- "built": "2026-12-09T19:59",
+ "built": "2026-12-10T22:37",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -128,7 +128,7 @@
    "genres": [
     "Drama",
     "Action",
-    "Adventure"
+    "Science fiction"
    ],
    "rt": "74%",
    "imdb": "tt32558705",
@@ -152,7 +152,7 @@
    "rt": "86%",
    "imdb": "tt35511966",
    "article": "La_bola_negra",
-   "about": "La bola negra, also known as The Black Ball, is a 2026 queer epic drama film directed by Javier Calvo and Javier Ambrossi, from a screenplay they co-wrote with Alberto Conejero, inspired by the incomplete work by Federico García Lorca and Conejero's play La piedra oscura.",
+   "about": "La bola negra, also known as The Black Ball, is a 2026 queer epic drama film directed by Javier Calvo and Javier Ambrossi, from a screenplay they co-wrote with Alberto Conejero, inspired by the incomplete play of the same name by Federico García Lorca and Conejero's play La piedra oscura.",
    "open": "thingswewatch://film?q=Q134548431"
   },
   {
@@ -224,6 +224,22 @@
    "open": "thingswewatch://film?q=Q134236545"
   },
   {
+   "id": "Q133885802",
+   "title": "The Debut",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-11",
+   "minutes": 105,
+   "mpa": "R",
+   "genres": [
+    "Musical"
+   ],
+   "imdb": "tt34718200",
+   "article": "The_Debut_(2026_film)",
+   "about": "The Debut is a 2026 American musical comedy-drama film written, directed, and co-produced by Jesse Eisenberg.",
+   "open": "thingswewatch://film?q=Q133885802"
+  },
+  {
    "id": "Q136700760",
    "title": "Godzilla Minus Zero",
    "year": 2026,
@@ -234,13 +250,30 @@
    "genres": [
     "Drama",
     "Action",
-    "Horror"
+    "Science fiction"
    ],
    "rt": "90%",
    "imdb": "tt34384661",
    "article": "Godzilla_Minus_Zero",
    "about": "Godzilla Minus Zero (Japanese: ゴジラ-0.0（マイナスゼロ）, Hepburn: Gojira Mainasu Zero) is a 2026 Japanese epic kaiju film written, directed, and with visual effects by Takashi Yamazaki.",
    "open": "thingswewatch://film?q=Q136700760"
+  },
+  {
+   "id": "Q136458718",
+   "title": "Rose",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-11",
+   "minutes": 94,
+   "genres": [
+    "Drama",
+    "Historical"
+   ],
+   "rt": "97%",
+   "imdb": "tt25399154",
+   "article": "Rose_(2026_film)",
+   "about": "Rose is a 2026 drama film directed by Markus Schleinzer, co-written with Alexander Brom.",
+   "open": "thingswewatch://film?q=Q136458718"
   },
   {
    "id": "Q136706560",
@@ -318,8 +351,8 @@
    "opened": "2026-12-04",
    "mpa": "R",
    "genres": [
-    "Christmas",
-    "Action comedy"
+    "Action comedy",
+    "Christmas"
    ],
    "imdb": "tt32432428",
    "article": "Violent_Night_2",
@@ -358,6 +391,24 @@
    "article": "The_Gallerist_(film)",
    "about": "The Gallerist is a 2026 American dark comedy thriller film directed by Cathy Yan and starring Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli XCX, Youssef Kerkour, Zach Galifianakis, Da'Vine Joy Randolph, and Catherine Zeta-Jones.",
    "open": "thingswewatch://film?q=Q131381634"
+  },
+  {
+   "id": "Q136391219",
+   "title": "Ink",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-11",
+   "minutes": 116,
+   "mpa": "R",
+   "genres": [
+    "Drama",
+    "Biographical"
+   ],
+   "rt": "73%",
+   "imdb": "tt37967547",
+   "article": "Ink_(2026_film)",
+   "about": "Ink is a 2026 biographical drama film directed by Danny Boyle from a screenplay by James Graham adapted from his 2017 stage play.",
+   "open": "thingswewatch://film?q=Q136391219"
   },
   {
    "id": "Q137722359",
@@ -416,8 +467,8 @@
    "opened": "2026-12-02",
    "mpa": "PG",
    "genres": [
-    "Christmas",
-    "Action comedy"
+    "Action comedy",
+    "Christmas"
    ],
    "imdb": "tt16995302",
    "article": "The_Man_with_the_Bag_(film)",
@@ -438,6 +489,37 @@
    "article": "Guarding_Stars",
    "about": "Guarding Stars is a 2026 American Christmas romantic comedy film directed by Elizabeth Allen Rosenbaum from a screenplay by Erin Cardillo, Richard Keith, Gina Matthews, and Grant Scharbo, based on the 2022 novel The Bodyguard by Katherine Center.",
    "open": "thingswewatch://film?q=Q141189422"
+  },
+  {
+   "id": "Q131144618",
+   "title": "Zero A. D.: The Birth of Christ",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-11",
+   "genres": [
+    "Drama",
+    "Epic",
+    "Bible"
+   ],
+   "imdb": "tt34491649",
+   "article": "Zero_A._D.:_The_Birth_of_Christ",
+   "about": "Zero A. D.: The Birth of Christ is a 2026 American epic biblical drama film set during the Massacre of the Innocents as told in the Gospel of Matthew from the Bible.",
+   "open": "thingswewatch://film?q=Q131144618"
+  },
+  {
+   "id": "Q138029709",
+   "title": "Clarissa",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-11",
+   "genres": [
+    "Drama",
+    "Historical"
+   ],
+   "imdb": "tt33335610",
+   "article": "Clarissa_(2026_film)",
+   "about": "Clarissa is a 2026 drama film directed and produced by Arie Esiri and Chuko Esiri.",
+   "open": "thingswewatch://film?q=Q138029709"
   },
   {
    "id": "Q136502675",
@@ -567,88 +649,6 @@
    "open": "thingswewatch://film?q=Q125822675"
   },
   {
-   "id": "Q131144618",
-   "title": "Zero A. D.: The Birth of Christ",
-   "year": 2026,
-   "status": "soon",
-   "opened": "2026-12-11",
-   "genres": [
-    "Drama",
-    "Epic",
-    "Bible"
-   ],
-   "imdb": "tt34491649",
-   "article": "Zero_A._D.:_The_Birth_of_Christ",
-   "about": "Zero A. D.: The Birth of Christ is a 2026 American epic biblical drama film set during the Massacre of the Innocents as told in the Gospel of Matthew from the Bible.",
-   "open": "thingswewatch://film?q=Q131144618"
-  },
-  {
-   "id": "Q136391219",
-   "title": "Ink",
-   "year": 2026,
-   "status": "soon",
-   "opened": "2026-12-11",
-   "minutes": 116,
-   "mpa": "R",
-   "genres": [
-    "Drama",
-    "Biographical"
-   ],
-   "rt": "73%",
-   "imdb": "tt37967547",
-   "article": "Ink_(2026_film)",
-   "about": "Ink is a 2026 biographical drama film directed by Danny Boyle from a screenplay by James Graham adapted from his 2017 stage play.",
-   "open": "thingswewatch://film?q=Q136391219"
-  },
-  {
-   "id": "Q136458718",
-   "title": "Rose",
-   "year": 2026,
-   "status": "soon",
-   "opened": "2026-12-11",
-   "minutes": 94,
-   "genres": [
-    "Drama",
-    "Historical"
-   ],
-   "rt": "97%",
-   "imdb": "tt25399154",
-   "article": "Rose_(2026_film)",
-   "about": "Rose is a 2026 drama film directed by Markus Schleinzer, co-written with Alexander Brom.",
-   "open": "thingswewatch://film?q=Q136458718"
-  },
-  {
-   "id": "Q138029709",
-   "title": "Clarissa",
-   "year": 2026,
-   "status": "soon",
-   "opened": "2026-12-11",
-   "genres": [
-    "Drama",
-    "Historical"
-   ],
-   "imdb": "tt33335610",
-   "article": "Clarissa_(2026_film)",
-   "about": "Clarissa is a 2026 drama film directed and produced by Arie Esiri and Chuko Esiri.",
-   "open": "thingswewatch://film?q=Q138029709"
-  },
-  {
-   "id": "Q133885802",
-   "title": "The Debut",
-   "year": 2026,
-   "status": "soon",
-   "opened": "2026-12-11",
-   "minutes": 105,
-   "mpa": "R",
-   "genres": [
-    "Musical"
-   ],
-   "imdb": "tt34718200",
-   "article": "The_Debut_(2026_film)",
-   "about": "The Debut is a 2026 American musical comedy-drama film written, directed, and co-produced by Jesse Eisenberg.",
-   "open": "thingswewatch://film?q=Q133885802"
-  },
-  {
    "id": "Q135267913",
    "title": "Artificial",
    "year": 2026,
@@ -656,8 +656,8 @@
    "opened": "2026-12-25",
    "genres": [
     "Drama",
-    "Comedy",
-    "Biographical"
+    "Biographical",
+    "Comedy"
    ],
    "rt": "95%",
    "imdb": "tt37171180",
