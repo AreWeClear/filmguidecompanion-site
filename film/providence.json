@@ -4,7 +4,7 @@
  "name": "Providence",
  "state": "RI",
  "tz": "America/New_York",
- "built": "2026-12-10T22:37",
+ "built": "2026-12-11T22:29",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -137,6 +137,22 @@
    "open": "thingswewatch://film?q=Q126390739"
   },
   {
+   "id": "Q135713425",
+   "title": "Focker-in-Law",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-25",
+   "minutes": 105,
+   "mpa": "PG-13",
+   "genres": [
+    "Comedy"
+   ],
+   "imdb": "tt34966140",
+   "article": "Focker_In-Law",
+   "about": "Focker In-Law is a 2026 American comedy film written and directed by John Hamburg from a story by Hamburg, Ilana Glazer, and Austen Earl.",
+   "open": "thingswewatch://film?q=Q135713425"
+  },
+  {
    "id": "Q134548431",
    "title": "La bola negra",
    "year": 2026,
@@ -172,22 +188,6 @@
    "article": "I_Play_Rocky",
    "about": "I Play Rocky is a 2026 American biographical drama film directed by Peter Farrelly and written by Peter Gamble.",
    "open": "thingswewatch://film?q=Q136524973"
-  },
-  {
-   "id": "Q135713425",
-   "title": "Focker-in-Law",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-25",
-   "minutes": 105,
-   "mpa": "PG-13",
-   "genres": [
-    "Comedy"
-   ],
-   "imdb": "tt34966140",
-   "article": "Focker_In-Law",
-   "about": "Focker In-Law is a 2026 American comedy film written and directed by John Hamburg from a story by Hamburg, Ilana Glazer, and Austen Earl.",
-   "open": "thingswewatch://film?q=Q135713425"
   },
   {
    "id": "Q136650058",
@@ -291,41 +291,6 @@
    "open": "thingswewatch://film?q=Q136706560"
   },
   {
-   "id": "Q137826900",
-   "title": "The Mosquito Bowl",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-30",
-   "genres": [
-    "Action",
-    "Sport",
-    "Historical"
-   ],
-   "rt": "40%",
-   "imdb": "tt36413910",
-   "article": "The_Mosquito_Bowl",
-   "about": "The Mosquito Bowl is a 2026 American war film directed, co-written, and produced by Peter Berg for Netflix.",
-   "open": "thingswewatch://film?q=Q137826900"
-  },
-  {
-   "id": "Q136428321",
-   "title": "Wicker",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-30",
-   "minutes": 105,
-   "mpa": "R",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "rt": "94%",
-   "imdb": "tt29611136",
-   "article": "Wicker_(film)",
-   "about": "Wicker is a 2026 romantic fantasy comedy-drama film written and directed by Alex Huston Fischer and Eleanor Wilson, based on the short story \"The Wicker Husband\" by Ursula Wills.",
-   "open": "thingswewatch://film?q=Q136428321"
-  },
-  {
    "id": "Q128502486",
    "title": "Josephine",
    "year": 2026,
@@ -411,22 +376,6 @@
    "open": "thingswewatch://film?q=Q136391219"
   },
   {
-   "id": "Q137722359",
-   "title": "Elsinore",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-20",
-   "genres": [
-    "Drama",
-    "Biographical"
-   ],
-   "rt": "88%",
-   "imdb": "tt37363222",
-   "article": "Elsinore_(film)",
-   "about": "Elsinore is a 2026 biographical drama film about Scottish actor Ian Charleson (1949–1990), especially his performances as Hamlet at London's Royal National Theatre, in the last months of his life as he is dying from AIDS. Directed by Simon Stone and written by Stephen Beresford, the film stars Andrew Scott as Charleson and Olivia Colman as his doctor, Margaret Johnson.",
-   "open": "thingswewatch://film?q=Q137722359"
-  },
-  {
    "id": "Q139042812",
    "title": "Club Kid",
    "year": 2026,
@@ -445,19 +394,38 @@
    "open": "thingswewatch://film?q=Q139042812"
   },
   {
-   "id": "Q136757568",
-   "title": "Heartland",
+   "id": "Q137722359",
+   "title": "Elsinore",
    "year": 2026,
    "status": "now",
-   "opened": "2026-11-13",
+   "opened": "2026-11-20",
    "genres": [
-    "Mystery",
-    "Thriller"
+    "Drama",
+    "Biographical"
    ],
-   "imdb": "tt38213251",
-   "article": "Heartland_(2026_film)",
-   "about": "Heartland is a 2026 American mystery thriller film written and directed by Shana Feste, and starring Jessica Chastain as a former country singer who returns to Nashville in search of her missing niece.",
-   "open": "thingswewatch://film?q=Q136757568"
+   "rt": "88%",
+   "imdb": "tt37363222",
+   "article": "Elsinore_(film)",
+   "about": "Elsinore is a 2026 biographical drama film about Scottish actor Ian Charleson (1949–1990), especially his performances as Hamlet at London's Royal National Theatre, in the last months of his life as he is dying from AIDS. Directed by Simon Stone and written by Stephen Beresford, the film stars Andrew Scott as Charleson and Olivia Colman as his doctor, Margaret Johnson.",
+   "open": "thingswewatch://film?q=Q137722359"
+  },
+  {
+   "id": "Q140324214",
+   "title": "Steps",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-20",
+   "minutes": 102,
+   "mpa": "PG",
+   "genres": [
+    "Fantasy",
+    "Comedy",
+    "Adventure"
+   ],
+   "imdb": "tt14413964",
+   "article": "Steps_(film)",
+   "about": "Steps is a 2026 American animated fantasy comedy film directed by Alyce Tzue and John Ripa, loosely based on the fairy tale Cinderella from an idea by the Garfunkel and Oates duo Riki Lindhome and Kate Micucci.",
+   "open": "thingswewatch://film?q=Q140324214"
   },
   {
    "id": "Q129998561",
@@ -474,6 +442,21 @@
    "article": "The_Man_with_the_Bag_(film)",
    "about": "The Man with the Bag is a 2026 American Christmas adventure comedy film directed by Adam Shankman and written by Allan Rice.",
    "open": "thingswewatch://film?q=Q129998561"
+  },
+  {
+   "id": "Q136757568",
+   "title": "Heartland",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-13",
+   "genres": [
+    "Thriller",
+    "Mystery"
+   ],
+   "imdb": "tt38213251",
+   "article": "Heartland_(2026_film)",
+   "about": "Heartland is a 2026 American mystery thriller film written and directed by Shana Feste, and starring Jessica Chastain as a former country singer who returns to Nashville in search of her missing niece.",
+   "open": "thingswewatch://film?q=Q136757568"
   },
   {
    "id": "Q141189422",
@@ -554,37 +537,6 @@
    "open": "thingswewatch://film?q=Q135644103"
   },
   {
-   "id": "Q137836706",
-   "title": "Queen at Sea",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-30",
-   "genres": [
-    "Drama"
-   ],
-   "rt": "93%",
-   "imdb": "tt27541205",
-   "article": "Queen_at_Sea",
-   "about": "Queen at Sea is a 2026 drama film written and directed by Lance Hammer.",
-   "open": "thingswewatch://film?q=Q137836706"
-  },
-  {
-   "id": "Q132240256",
-   "title": "The Mongoose",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-10-30",
-   "minutes": 98,
-   "mpa": "R",
-   "genres": [
-    "Action"
-   ],
-   "imdb": "tt13611778",
-   "article": "The_Mongoose_(film)",
-   "about": "The Mongoose is a 2026 action thriller film written by Thompson Evans, directed by Mark Vanselow in his directorial debut and starring Liam Neeson, Marisa Tomei, Ving Rhames, and Michael Chiklis.",
-   "open": "thingswewatch://film?q=Q132240256"
-  },
-  {
    "id": "Q132168877",
    "title": "November 1963",
    "year": 2026,
@@ -649,15 +601,32 @@
    "open": "thingswewatch://film?q=Q125822675"
   },
   {
+   "id": "Q124714245",
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "status": "soon",
+   "opened": "2026-12-18",
+   "minutes": 150,
+   "mpa": "PG-13",
+   "genres": [
+    "Science fiction",
+    "Epic"
+   ],
+   "imdb": "tt31378509",
+   "article": "Dune:_Part_Three",
+   "about": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan.",
+   "open": "thingswewatch://film?q=Q124714245"
+  },
+  {
    "id": "Q135267913",
    "title": "Artificial",
    "year": 2026,
    "status": "soon",
    "opened": "2026-12-25",
    "genres": [
+    "Comedy",
     "Drama",
-    "Biographical",
-    "Comedy"
+    "Biographical"
    ],
    "rt": "95%",
    "imdb": "tt37171180",
