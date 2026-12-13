@@ -4,7 +4,7 @@
  "name": "Providence",
  "state": "RI",
  "tz": "America/New_York",
- "built": "2026-12-11T22:29",
+ "built": "2026-12-12T21:05",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -128,7 +128,7 @@
    "genres": [
     "Drama",
     "Action",
-    "Science fiction"
+    "Adventure"
    ],
    "rt": "74%",
    "imdb": "tt32558705",
@@ -250,7 +250,7 @@
    "genres": [
     "Drama",
     "Action",
-    "Science fiction"
+    "Horror"
    ],
    "rt": "90%",
    "imdb": "tt34384661",
@@ -465,8 +465,8 @@
    "status": "now",
    "opened": "2026-11-18",
    "genres": [
-    "Christmas",
-    "Romantic comedy"
+    "Romantic comedy",
+    "Christmas"
    ],
    "imdb": "tt6611324",
    "article": "Guarding_Stars",
@@ -475,7 +475,7 @@
   },
   {
    "id": "Q131144618",
-   "title": "Zero A. D.: The Birth of Christ",
+   "title": "Zero A.D.: The Birth of Christ",
    "year": 2026,
    "status": "now",
    "opened": "2026-12-11",
@@ -485,7 +485,7 @@
     "Bible"
    ],
    "imdb": "tt34491649",
-   "article": "Zero_A._D.:_The_Birth_of_Christ",
+   "article": "Zero_A.D.:_The_Birth_of_Christ",
    "about": "Zero A. D.: The Birth of Christ is a 2026 American epic biblical drama film set during the Massacre of the Innocents as told in the Gospel of Matthew from the Bible.",
    "open": "thingswewatch://film?q=Q131144618"
   },
@@ -624,8 +624,8 @@
    "status": "soon",
    "opened": "2026-12-25",
    "genres": [
-    "Comedy",
     "Drama",
+    "Comedy",
     "Biographical"
    ],
    "rt": "95%",
