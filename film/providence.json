@@ -4,7 +4,7 @@
  "name": "Providence",
  "state": "RI",
  "tz": "America/New_York",
- "built": "2026-12-12T21:05",
+ "built": "2026-12-13T21:00",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -137,6 +137,24 @@
    "open": "thingswewatch://film?q=Q126390739"
   },
   {
+   "id": "Q136524973",
+   "title": "I Play Rocky",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-06",
+   "minutes": 128,
+   "mpa": "PG-13",
+   "genres": [
+    "Drama",
+    "Biographical"
+   ],
+   "rt": "88%",
+   "imdb": "tt11995650",
+   "article": "I_Play_Rocky",
+   "about": "I Play Rocky is a 2026 American biographical drama film directed by Peter Farrelly and written by Peter Gamble.",
+   "open": "thingswewatch://film?q=Q136524973"
+  },
+  {
    "id": "Q135713425",
    "title": "Focker-in-Law",
    "year": 2026,
@@ -168,26 +186,8 @@
    "rt": "86%",
    "imdb": "tt35511966",
    "article": "La_bola_negra",
-   "about": "La bola negra, also known as The Black Ball, is a 2026 queer epic drama film directed by Javier Calvo and Javier Ambrossi, from a screenplay they co-wrote with Alberto Conejero, inspired by the incomplete play of the same name by Federico García Lorca and Conejero's play La piedra oscura.",
+   "about": "La bola negra, also known as The Black Ball, is a 2026 epic drama film directed by Javier Calvo and Javier Ambrossi, from a screenplay they co-wrote with Alberto Conejero, inspired by the incomplete play of the same name by Federico García Lorca and Conejero's play La piedra oscura.",
    "open": "thingswewatch://film?q=Q134548431"
-  },
-  {
-   "id": "Q136524973",
-   "title": "I Play Rocky",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-06",
-   "minutes": 128,
-   "mpa": "PG-13",
-   "genres": [
-    "Drama",
-    "Biographical"
-   ],
-   "rt": "88%",
-   "imdb": "tt11995650",
-   "article": "I_Play_Rocky",
-   "about": "I Play Rocky is a 2026 American biographical drama film directed by Peter Farrelly and written by Peter Gamble.",
-   "open": "thingswewatch://film?q=Q136524973"
   },
   {
    "id": "Q136650058",
@@ -291,6 +291,22 @@
    "open": "thingswewatch://film?q=Q136706560"
   },
   {
+   "id": "Q136108814",
+   "title": "Violent Night 2",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-04",
+   "mpa": "R",
+   "genres": [
+    "Action comedy",
+    "Christmas"
+   ],
+   "imdb": "tt32432428",
+   "article": "Violent_Night_2",
+   "about": "Violent Night 2 is a 2026 American Christmas action comedy film directed by Tommy Wirkola and written by Pat Casey and Josh Miller.",
+   "open": "thingswewatch://film?q=Q136108814"
+  },
+  {
    "id": "Q128502486",
    "title": "Josephine",
    "year": 2026,
@@ -307,22 +323,6 @@
    "article": "Josephine_(2026_film)",
    "about": "Josephine is a 2026 American psychological drama film written, directed, and produced by Beth de Araújo.",
    "open": "thingswewatch://film?q=Q128502486"
-  },
-  {
-   "id": "Q136108814",
-   "title": "Violent Night 2",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-12-04",
-   "mpa": "R",
-   "genres": [
-    "Action comedy",
-    "Christmas"
-   ],
-   "imdb": "tt32432428",
-   "article": "Violent_Night_2",
-   "about": "Violent Night 2 is a 2026 American Christmas action comedy film directed by Tommy Wirkola and written by Pat Casey and Josh Miller.",
-   "open": "thingswewatch://film?q=Q136108814"
   },
   {
    "id": "Q134520822",
@@ -348,8 +348,8 @@
    "opened": "2026-12-04",
    "minutes": 94,
    "genres": [
-    "Thriller",
-    "Black comedy"
+    "Black comedy",
+    "Thriller"
    ],
    "rt": "54%",
    "imdb": "tt34382912",
@@ -376,6 +376,22 @@
    "open": "thingswewatch://film?q=Q136391219"
   },
   {
+   "id": "Q137722359",
+   "title": "Elsinore",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-20",
+   "genres": [
+    "Drama",
+    "Biographical"
+   ],
+   "rt": "88%",
+   "imdb": "tt37363222",
+   "article": "Elsinore_(film)",
+   "about": "Elsinore is a 2026 biographical drama film about Scottish actor Ian Charleson (1949–1990), especially his performances as Hamlet at London's Royal National Theatre, in the last months of his life as he is dying from AIDS. Directed by Simon Stone and written by Stephen Beresford, the film stars Andrew Scott as Charleson and Olivia Colman as his doctor, Margaret Johnson.",
+   "open": "thingswewatch://film?q=Q137722359"
+  },
+  {
    "id": "Q139042812",
    "title": "Club Kid",
    "year": 2026,
@@ -394,22 +410,6 @@
    "open": "thingswewatch://film?q=Q139042812"
   },
   {
-   "id": "Q137722359",
-   "title": "Elsinore",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-20",
-   "genres": [
-    "Drama",
-    "Biographical"
-   ],
-   "rt": "88%",
-   "imdb": "tt37363222",
-   "article": "Elsinore_(film)",
-   "about": "Elsinore is a 2026 biographical drama film about Scottish actor Ian Charleson (1949–1990), especially his performances as Hamlet at London's Royal National Theatre, in the last months of his life as he is dying from AIDS. Directed by Simon Stone and written by Stephen Beresford, the film stars Andrew Scott as Charleson and Olivia Colman as his doctor, Margaret Johnson.",
-   "open": "thingswewatch://film?q=Q137722359"
-  },
-  {
    "id": "Q140324214",
    "title": "Steps",
    "year": 2026,
@@ -418,8 +418,8 @@
    "minutes": 102,
    "mpa": "PG",
    "genres": [
-    "Fantasy",
     "Comedy",
+    "Fantasy",
     "Adventure"
    ],
    "imdb": "tt14413964",
@@ -450,8 +450,8 @@
    "status": "now",
    "opened": "2026-11-13",
    "genres": [
-    "Thriller",
-    "Mystery"
+    "Mystery",
+    "Thriller"
    ],
    "imdb": "tt38213251",
    "article": "Heartland_(2026_film)",
