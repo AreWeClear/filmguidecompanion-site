@@ -4,7 +4,7 @@
  "name": "Providence",
  "state": "RI",
  "tz": "America/New_York",
- "built": "2026-12-13T21:00",
+ "built": "2026-12-15T02:46",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -215,8 +215,8 @@
    "minutes": 140,
    "mpa": "R",
    "genres": [
-    "Comedy drama",
-    "Crime drama"
+    "Crime drama",
+    "Comedy drama"
    ],
    "imdb": "tt36408401",
    "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
@@ -249,14 +249,30 @@
    "mpa": "R",
    "genres": [
     "Drama",
-    "Action",
-    "Horror"
+    "Horror",
+    "Action"
    ],
    "rt": "90%",
    "imdb": "tt34384661",
    "article": "Godzilla_Minus_Zero",
    "about": "Godzilla Minus Zero (Japanese: ゴジラ-0.0（マイナスゼロ）, Hepburn: Gojira Mainasu Zero) is a 2026 Japanese epic kaiju film written, directed, and with visual effects by Takashi Yamazaki.",
    "open": "thingswewatch://film?q=Q136700760"
+  },
+  {
+   "id": "Q136108814",
+   "title": "Violent Night 2",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-04",
+   "mpa": "R",
+   "genres": [
+    "Christmas",
+    "Action comedy"
+   ],
+   "imdb": "tt32432428",
+   "article": "Violent_Night_2",
+   "about": "Violent Night 2 is a 2026 American Christmas action comedy film directed by Tommy Wirkola and written by Pat Casey and Josh Miller.",
+   "open": "thingswewatch://film?q=Q136108814"
   },
   {
    "id": "Q136458718",
@@ -289,22 +305,6 @@
    "article": "Behemoth!",
    "about": "Behemoth!",
    "open": "thingswewatch://film?q=Q136706560"
-  },
-  {
-   "id": "Q136108814",
-   "title": "Violent Night 2",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-12-04",
-   "mpa": "R",
-   "genres": [
-    "Action comedy",
-    "Christmas"
-   ],
-   "imdb": "tt32432428",
-   "article": "Violent_Night_2",
-   "about": "Violent Night 2 is a 2026 American Christmas action comedy film directed by Tommy Wirkola and written by Pat Casey and Josh Miller.",
-   "open": "thingswewatch://film?q=Q136108814"
   },
   {
    "id": "Q128502486",
@@ -348,8 +348,8 @@
    "opened": "2026-12-04",
    "minutes": 94,
    "genres": [
-    "Black comedy",
-    "Thriller"
+    "Thriller",
+    "Black comedy"
    ],
    "rt": "54%",
    "imdb": "tt34382912",
@@ -418,14 +418,29 @@
    "minutes": 102,
    "mpa": "PG",
    "genres": [
-    "Comedy",
     "Fantasy",
+    "Comedy",
     "Adventure"
    ],
    "imdb": "tt14413964",
    "article": "Steps_(film)",
    "about": "Steps is a 2026 American animated fantasy comedy film directed by Alyce Tzue and John Ripa, loosely based on the fairy tale Cinderella from an idea by the Garfunkel and Oates duo Riki Lindhome and Kate Micucci.",
    "open": "thingswewatch://film?q=Q140324214"
+  },
+  {
+   "id": "Q141189422",
+   "title": "Guarding Stars",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-18",
+   "genres": [
+    "Romantic comedy",
+    "Christmas"
+   ],
+   "imdb": "tt6611324",
+   "article": "Guarding_Stars",
+   "about": "Guarding Stars is a 2026 American Christmas romantic comedy film directed by Elizabeth Allen Rosenbaum from a screenplay by Erin Cardillo, Richard Keith, Gina Matthews, and Grant Scharbo, based on the 2022 novel The Bodyguard by Katherine Center.",
+   "open": "thingswewatch://film?q=Q141189422"
   },
   {
    "id": "Q129998561",
@@ -435,8 +450,8 @@
    "opened": "2026-12-02",
    "mpa": "PG",
    "genres": [
-    "Action comedy",
-    "Christmas"
+    "Christmas",
+    "Action comedy"
    ],
    "imdb": "tt16995302",
    "article": "The_Man_with_the_Bag_(film)",
@@ -457,21 +472,6 @@
    "article": "Heartland_(2026_film)",
    "about": "Heartland is a 2026 American mystery thriller film written and directed by Shana Feste, and starring Jessica Chastain as a former country singer who returns to Nashville in search of her missing niece.",
    "open": "thingswewatch://film?q=Q136757568"
-  },
-  {
-   "id": "Q141189422",
-   "title": "Guarding Stars",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-18",
-   "genres": [
-    "Romantic comedy",
-    "Christmas"
-   ],
-   "imdb": "tt6611324",
-   "article": "Guarding_Stars",
-   "about": "Guarding Stars is a 2026 American Christmas romantic comedy film directed by Elizabeth Allen Rosenbaum from a screenplay by Erin Cardillo, Richard Keith, Gina Matthews, and Grant Scharbo, based on the 2022 novel The Bodyguard by Katherine Center.",
-   "open": "thingswewatch://film?q=Q141189422"
   },
   {
    "id": "Q131144618",
@@ -528,8 +528,8 @@
    "mpa": "R",
    "genres": [
     "Drama",
-    "Biographical",
-    "Historical"
+    "Historical",
+    "Biographical"
    ],
    "imdb": "tt15095848",
    "article": "Being_Heumann",
@@ -544,9 +544,9 @@
    "opened": "2026-12-04",
    "minutes": 120,
    "genres": [
-    "Biographical",
     "Historical",
-    "Crime drama"
+    "Crime drama",
+    "Biographical"
    ],
    "imdb": "tt9219630",
    "article": "November_1963_(film)",
@@ -643,8 +643,8 @@
    "mpa": "R",
    "genres": [
     "Horror",
-    "Mystery",
-    "Thriller"
+    "Thriller",
+    "Mystery"
    ],
    "imdb": "tt34378250",
    "article": "Pendulum_(2027_film)",
