@@ -4,7 +4,7 @@
  "name": "Providence",
  "state": "RI",
  "tz": "America/New_York",
- "built": "2026-12-15T02:46",
+ "built": "2026-12-15T23:47",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -186,7 +186,7 @@
    "rt": "86%",
    "imdb": "tt35511966",
    "article": "La_bola_negra",
-   "about": "La bola negra, also known as The Black Ball, is a 2026 epic drama film directed by Javier Calvo and Javier Ambrossi, from a screenplay they co-wrote with Alberto Conejero, inspired by the incomplete play of the same name by Federico García Lorca and Conejero's play La piedra oscura.",
+   "about": "La bola negra, also known as The Black Ball, is a 2026 queer epic drama film directed by Javier Calvo and Javier Ambrossi, from a screenplay they co-wrote with Alberto Conejero, inspired by the incomplete play of the same name by Federico García Lorca and Conejero's play La piedra oscura.",
    "open": "thingswewatch://film?q=Q134548431"
   },
   {
@@ -215,8 +215,8 @@
    "minutes": 140,
    "mpa": "R",
    "genres": [
-    "Crime drama",
-    "Comedy drama"
+    "Comedy drama",
+    "Crime drama"
    ],
    "imdb": "tt36408401",
    "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
@@ -244,13 +244,13 @@
    "title": "Godzilla Minus Zero",
    "year": 2026,
    "status": "now",
-   "opened": "2026-11-03",
+   "opened": "2026-11-06",
    "minutes": 135,
    "mpa": "R",
    "genres": [
     "Drama",
-    "Horror",
-    "Action"
+    "Action",
+    "Horror"
    ],
    "rt": "90%",
    "imdb": "tt34384661",
@@ -266,8 +266,8 @@
    "opened": "2026-12-04",
    "mpa": "R",
    "genres": [
-    "Christmas",
-    "Action comedy"
+    "Action comedy",
+    "Christmas"
    ],
    "imdb": "tt32432428",
    "article": "Violent_Night_2",
@@ -325,22 +325,6 @@
    "open": "thingswewatch://film?q=Q128502486"
   },
   {
-   "id": "Q134520822",
-   "title": "How to Rob a Bank",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-13",
-   "minutes": 122,
-   "mpa": "R",
-   "genres": [
-    "Heist"
-   ],
-   "imdb": "tt35866986",
-   "article": "How_to_Rob_a_Bank_(2026_film)",
-   "about": "How to Rob a Bank is a 2026 American action comedy heist film directed by David Leitch and written by Mark Bianculli.",
-   "open": "thingswewatch://film?q=Q134520822"
-  },
-  {
    "id": "Q131381634",
    "title": "The Gallerist",
    "year": 2026,
@@ -356,6 +340,22 @@
    "article": "The_Gallerist_(film)",
    "about": "The Gallerist is a 2026 American dark comedy thriller film directed by Cathy Yan and starring Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli XCX, Youssef Kerkour, Zach Galifianakis, Da'Vine Joy Randolph, and Catherine Zeta-Jones.",
    "open": "thingswewatch://film?q=Q131381634"
+  },
+  {
+   "id": "Q134520822",
+   "title": "How to Rob a Bank",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-13",
+   "minutes": 122,
+   "mpa": "R",
+   "genres": [
+    "Heist"
+   ],
+   "imdb": "tt35866986",
+   "article": "How_to_Rob_a_Bank_(2026_film)",
+   "about": "How to Rob a Bank is a 2026 American action comedy heist film directed by David Leitch and written by Mark Bianculli.",
+   "open": "thingswewatch://film?q=Q134520822"
   },
   {
    "id": "Q136391219",
@@ -428,21 +428,6 @@
    "open": "thingswewatch://film?q=Q140324214"
   },
   {
-   "id": "Q141189422",
-   "title": "Guarding Stars",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-18",
-   "genres": [
-    "Romantic comedy",
-    "Christmas"
-   ],
-   "imdb": "tt6611324",
-   "article": "Guarding_Stars",
-   "about": "Guarding Stars is a 2026 American Christmas romantic comedy film directed by Elizabeth Allen Rosenbaum from a screenplay by Erin Cardillo, Richard Keith, Gina Matthews, and Grant Scharbo, based on the 2022 novel The Bodyguard by Katherine Center.",
-   "open": "thingswewatch://film?q=Q141189422"
-  },
-  {
    "id": "Q129998561",
    "title": "The Man with the Bag",
    "year": 2026,
@@ -450,13 +435,28 @@
    "opened": "2026-12-02",
    "mpa": "PG",
    "genres": [
-    "Christmas",
-    "Action comedy"
+    "Action comedy",
+    "Christmas"
    ],
    "imdb": "tt16995302",
    "article": "The_Man_with_the_Bag_(film)",
    "about": "The Man with the Bag is a 2026 American Christmas adventure comedy film directed by Adam Shankman and written by Allan Rice.",
    "open": "thingswewatch://film?q=Q129998561"
+  },
+  {
+   "id": "Q141189422",
+   "title": "Guarding Stars",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-18",
+   "genres": [
+    "Christmas",
+    "Romantic comedy"
+   ],
+   "imdb": "tt6611324",
+   "article": "Guarding_Stars",
+   "about": "Guarding Stars is a 2026 American Christmas romantic comedy film directed by Elizabeth Allen Rosenbaum from a screenplay by Erin Cardillo, Richard Keith, Gina Matthews, and Grant Scharbo, based on the 2022 novel The Bodyguard by Katherine Center.",
+   "open": "thingswewatch://film?q=Q141189422"
   },
   {
    "id": "Q136757568",
@@ -528,8 +528,8 @@
    "mpa": "R",
    "genres": [
     "Drama",
-    "Historical",
-    "Biographical"
+    "Biographical",
+    "Historical"
    ],
    "imdb": "tt15095848",
    "article": "Being_Heumann",
@@ -544,9 +544,9 @@
    "opened": "2026-12-04",
    "minutes": 120,
    "genres": [
+    "Biographical",
     "Historical",
-    "Crime drama",
-    "Biographical"
+    "Crime drama"
    ],
    "imdb": "tt9219630",
    "article": "November_1963_(film)",
@@ -643,8 +643,8 @@
    "mpa": "R",
    "genres": [
     "Horror",
-    "Thriller",
-    "Mystery"
+    "Mystery",
+    "Thriller"
    ],
    "imdb": "tt34378250",
    "article": "Pendulum_(2027_film)",
