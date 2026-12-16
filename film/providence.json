@@ -4,7 +4,7 @@
  "name": "Providence",
  "state": "RI",
  "tz": "America/New_York",
- "built": "2026-12-15T23:47",
+ "built": "2026-12-16T14:58",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -240,6 +240,23 @@
    "open": "thingswewatch://film?q=Q133885802"
   },
   {
+   "id": "Q136458718",
+   "title": "Rose",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-11",
+   "minutes": 94,
+   "genres": [
+    "Drama",
+    "Historical"
+   ],
+   "rt": "97%",
+   "imdb": "tt25399154",
+   "article": "Rose_(2026_film)",
+   "about": "Rose is a 2026 drama film directed by Markus Schleinzer, co-written with Alexander Brom.",
+   "open": "thingswewatch://film?q=Q136458718"
+  },
+  {
    "id": "Q136700760",
    "title": "Godzilla Minus Zero",
    "year": 2026,
@@ -266,30 +283,13 @@
    "opened": "2026-12-04",
    "mpa": "R",
    "genres": [
-    "Action comedy",
-    "Christmas"
+    "Christmas",
+    "Action comedy"
    ],
    "imdb": "tt32432428",
    "article": "Violent_Night_2",
    "about": "Violent Night 2 is a 2026 American Christmas action comedy film directed by Tommy Wirkola and written by Pat Casey and Josh Miller.",
    "open": "thingswewatch://film?q=Q136108814"
-  },
-  {
-   "id": "Q136458718",
-   "title": "Rose",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-12-11",
-   "minutes": 94,
-   "genres": [
-    "Drama",
-    "Historical"
-   ],
-   "rt": "97%",
-   "imdb": "tt25399154",
-   "article": "Rose_(2026_film)",
-   "about": "Rose is a 2026 drama film directed by Markus Schleinzer, co-written with Alexander Brom.",
-   "open": "thingswewatch://film?q=Q136458718"
   },
   {
    "id": "Q136706560",
@@ -418,8 +418,8 @@
    "minutes": 102,
    "mpa": "PG",
    "genres": [
-    "Fantasy",
     "Comedy",
+    "Fantasy",
     "Adventure"
    ],
    "imdb": "tt14413964",
@@ -435,8 +435,8 @@
    "opened": "2026-12-02",
    "mpa": "PG",
    "genres": [
-    "Action comedy",
-    "Christmas"
+    "Christmas",
+    "Action comedy"
    ],
    "imdb": "tt16995302",
    "article": "The_Man_with_the_Bag_(film)",
@@ -599,6 +599,22 @@
    "article": "Above_the_Below",
    "about": "Above the Below is a 2026 survival thriller film co-directed by Idris Elba and Martin Owen.",
    "open": "thingswewatch://film?q=Q125822675"
+  },
+  {
+   "id": "Q113244839",
+   "title": "Avengers: Doomsday",
+   "year": 2026,
+   "status": "soon",
+   "opened": "2026-12-18",
+   "genres": [
+    "Science fiction",
+    "Action",
+    "Adventure"
+   ],
+   "imdb": "tt21357150",
+   "article": "Avengers:_Doomsday",
+   "about": "Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers.",
+   "open": "thingswewatch://film?q=Q113244839"
   },
   {
    "id": "Q124714245",
