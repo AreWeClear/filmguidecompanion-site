@@ -4,7 +4,7 @@
  "name": "Albuquerque",
  "state": "NM",
  "tz": "America/Denver",
- "built": "2026-12-16T12:57",
+ "built": "2026-12-18T09:22",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -194,6 +194,39 @@
  ],
  "films": [
   {
+   "id": "Q113244839",
+   "title": "Avengers: Doomsday",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-18",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science fiction"
+   ],
+   "imdb": "tt21357150",
+   "article": "Avengers:_Doomsday",
+   "about": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers.",
+   "open": "thingswewatch://film?q=Q113244839"
+  },
+  {
+   "id": "Q124714245",
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-18",
+   "minutes": 150,
+   "mpa": "PG-13",
+   "genres": [
+    "Epic",
+    "Science fiction"
+   ],
+   "imdb": "tt31378509",
+   "article": "Dune:_Part_Three",
+   "about": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan.",
+   "open": "thingswewatch://film?q=Q124714245"
+  },
+  {
    "id": "Q126390739",
    "title": "The Hunger Games: Sunrise on the Reaping",
    "year": 2026,
@@ -291,8 +324,8 @@
    "minutes": 140,
    "mpa": "R",
    "genres": [
-    "Comedy drama",
-    "Crime drama"
+    "Crime drama",
+    "Comedy drama"
    ],
    "imdb": "tt36408401",
    "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
@@ -359,8 +392,8 @@
    "opened": "2026-12-04",
    "mpa": "R",
    "genres": [
-    "Christmas",
-    "Action comedy"
+    "Action comedy",
+    "Christmas"
    ],
    "imdb": "tt32432428",
    "article": "Violent_Night_2",
@@ -494,8 +527,8 @@
    "minutes": 102,
    "mpa": "PG",
    "genres": [
-    "Comedy",
     "Fantasy",
+    "Comedy",
     "Adventure"
    ],
    "imdb": "tt14413964",
@@ -511,8 +544,8 @@
    "opened": "2026-12-02",
    "mpa": "PG",
    "genres": [
-    "Christmas",
-    "Action comedy"
+    "Action comedy",
+    "Christmas"
    ],
    "imdb": "tt16995302",
    "article": "The_Man_with_the_Bag_(film)",
@@ -526,8 +559,8 @@
    "status": "now",
    "opened": "2026-11-18",
    "genres": [
-    "Christmas",
-    "Romantic comedy"
+    "Romantic comedy",
+    "Christmas"
    ],
    "imdb": "tt6611324",
    "article": "Guarding_Stars",
@@ -541,8 +574,8 @@
    "status": "now",
    "opened": "2026-11-13",
    "genres": [
-    "Mystery",
-    "Thriller"
+    "Thriller",
+    "Mystery"
    ],
    "imdb": "tt38213251",
    "article": "Heartland_(2026_film)",
@@ -621,8 +654,8 @@
    "minutes": 120,
    "genres": [
     "Biographical",
-    "Historical",
-    "Crime drama"
+    "Crime drama",
+    "Historical"
    ],
    "imdb": "tt9219630",
    "article": "November_1963_(film)",
@@ -675,39 +708,6 @@
    "article": "Above_the_Below",
    "about": "Above the Below is a 2026 survival thriller film co-directed by Idris Elba and Martin Owen.",
    "open": "thingswewatch://film?q=Q125822675"
-  },
-  {
-   "id": "Q113244839",
-   "title": "Avengers: Doomsday",
-   "year": 2026,
-   "status": "soon",
-   "opened": "2026-12-18",
-   "genres": [
-    "Science fiction",
-    "Action",
-    "Adventure"
-   ],
-   "imdb": "tt21357150",
-   "article": "Avengers:_Doomsday",
-   "about": "Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers.",
-   "open": "thingswewatch://film?q=Q113244839"
-  },
-  {
-   "id": "Q124714245",
-   "title": "Dune: Part Three",
-   "year": 2026,
-   "status": "soon",
-   "opened": "2026-12-18",
-   "minutes": 150,
-   "mpa": "PG-13",
-   "genres": [
-    "Science fiction",
-    "Epic"
-   ],
-   "imdb": "tt31378509",
-   "article": "Dune:_Part_Three",
-   "about": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan.",
-   "open": "thingswewatch://film?q=Q124714245"
   },
   {
    "id": "Q135267913",
