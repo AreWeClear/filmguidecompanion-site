@@ -4,7 +4,7 @@
  "name": "Albuquerque",
  "state": "NM",
  "tz": "America/Denver",
- "built": "2026-12-18T09:22",
+ "built": "2026-12-19T08:30",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -218,8 +218,8 @@
    "minutes": 150,
    "mpa": "PG-13",
    "genres": [
-    "Epic",
-    "Science fiction"
+    "Science fiction",
+    "Epic"
    ],
    "imdb": "tt31378509",
    "article": "Dune:_Part_Three",
@@ -244,24 +244,6 @@
    "article": "The_Hunger_Games:_Sunrise_on_the_Reaping",
    "about": "The Hunger Games: Sunrise on the Reaping is a 2026 American dystopian film produced and directed by Francis Lawrence from a screenplay by Billy Ray and Michael Lesslie.",
    "open": "thingswewatch://film?q=Q126390739"
-  },
-  {
-   "id": "Q136524973",
-   "title": "I Play Rocky",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-06",
-   "minutes": 128,
-   "mpa": "PG-13",
-   "genres": [
-    "Drama",
-    "Biographical"
-   ],
-   "rt": "88%",
-   "imdb": "tt11995650",
-   "article": "I_Play_Rocky",
-   "about": "I Play Rocky is a 2026 American biographical drama film directed by Peter Farrelly and written by Peter Gamble.",
-   "open": "thingswewatch://film?q=Q136524973"
   },
   {
    "id": "Q135713425",
@@ -324,8 +306,8 @@
    "minutes": 140,
    "mpa": "R",
    "genres": [
-    "Crime drama",
-    "Comedy drama"
+    "Comedy drama",
+    "Crime drama"
    ],
    "imdb": "tt36408401",
    "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
@@ -364,25 +346,6 @@
    "article": "Rose_(2026_film)",
    "about": "Rose is a 2026 drama film directed by Markus Schleinzer, co-written with Alexander Brom.",
    "open": "thingswewatch://film?q=Q136458718"
-  },
-  {
-   "id": "Q136700760",
-   "title": "Godzilla Minus Zero",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-06",
-   "minutes": 135,
-   "mpa": "R",
-   "genres": [
-    "Drama",
-    "Action",
-    "Horror"
-   ],
-   "rt": "90%",
-   "imdb": "tt34384661",
-   "article": "Godzilla_Minus_Zero",
-   "about": "Godzilla Minus Zero (Japanese: ゴジラ-0.0（マイナスゼロ）, Hepburn: Gojira Mainasu Zero) is a 2026 Japanese epic kaiju film written, directed, and with visual effects by Takashi Yamazaki.",
-   "open": "thingswewatch://film?q=Q136700760"
   },
   {
    "id": "Q136108814",
@@ -505,7 +468,7 @@
    "title": "Club Kid",
    "year": 2026,
    "status": "now",
-   "opened": "2026-11-06",
+   "opened": "2026-11-26",
    "minutes": 121,
    "mpa": "R",
    "genres": [
@@ -559,8 +522,8 @@
    "status": "now",
    "opened": "2026-11-18",
    "genres": [
-    "Romantic comedy",
-    "Christmas"
+    "Christmas",
+    "Romantic comedy"
    ],
    "imdb": "tt6611324",
    "article": "Guarding_Stars",
@@ -574,8 +537,8 @@
    "status": "now",
    "opened": "2026-11-13",
    "genres": [
-    "Thriller",
-    "Mystery"
+    "Mystery",
+    "Thriller"
    ],
    "imdb": "tt38213251",
    "article": "Heartland_(2026_film)",
@@ -614,38 +577,6 @@
    "open": "thingswewatch://film?q=Q138029709"
   },
   {
-   "id": "Q136502675",
-   "title": "Ghost Soldier",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-06",
-   "mpa": "PG-13",
-   "genres": [
-    "Action"
-   ],
-   "imdb": "tt38686316",
-   "article": "Ghost_Soldier_(film)",
-   "about": "Ghost Soldier is a 2026 American action film directed by William Eubank and written by Chris Papasadero.",
-   "open": "thingswewatch://film?q=Q136502675"
-  },
-  {
-   "id": "Q135644103",
-   "title": "Being Heumann",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-06",
-   "mpa": "R",
-   "genres": [
-    "Drama",
-    "Biographical",
-    "Historical"
-   ],
-   "imdb": "tt15095848",
-   "article": "Being_Heumann",
-   "about": "Being Heumann is a 2026 American biographical drama film directed by Sian Heder, starring Ruth Madeley as disability rights activist Judith Heumann, and Mark Ruffalo as United States Secretary of Health and Human Services Joseph A. Califano Jr., who opposed the movement, led by Heumann, for the first U.S. federal civil rights protection for people with disabilities.",
-   "open": "thingswewatch://film?q=Q135644103"
-  },
-  {
    "id": "Q132168877",
    "title": "November 1963",
    "year": 2026,
@@ -654,8 +585,8 @@
    "minutes": 120,
    "genres": [
     "Biographical",
-    "Crime drama",
-    "Historical"
+    "Historical",
+    "Crime drama"
    ],
    "imdb": "tt9219630",
    "article": "November_1963_(film)",
