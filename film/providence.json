@@ -4,7 +4,7 @@
  "name": "Providence",
  "state": "RI",
  "tz": "America/New_York",
- "built": "2026-12-20T10:44",
+ "built": "2026-12-21T14:52",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -123,6 +123,8 @@
    "year": 2026,
    "status": "now",
    "opened": "2026-12-18",
+   "minutes": 150,
+   "mpa": "PG-13",
    "genres": [
     "Adventure",
     "Action",
@@ -170,22 +172,6 @@
    "open": "thingswewatch://film?q=Q126390739"
   },
   {
-   "id": "Q135713425",
-   "title": "Focker-in-Law",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-25",
-   "minutes": 105,
-   "mpa": "PG-13",
-   "genres": [
-    "Comedy"
-   ],
-   "imdb": "tt34966140",
-   "article": "Focker_In-Law",
-   "about": "Focker In-Law is a 2026 American comedy film written and directed by John Hamburg from a story by Hamburg, Ilana Glazer, and Austen Earl.",
-   "open": "thingswewatch://film?q=Q135713425"
-  },
-  {
    "id": "Q134548431",
    "title": "La bola negra",
    "year": 2026,
@@ -203,6 +189,22 @@
    "article": "La_bola_negra",
    "about": "La bola negra, also known as The Black Ball, is a 2026 queer epic drama film directed by Javier Calvo and Javier Ambrossi, from a screenplay they co-wrote with Alberto Conejero, inspired by the incomplete play of the same name by Federico García Lorca and Conejero's play La piedra oscura.",
    "open": "thingswewatch://film?q=Q134548431"
+  },
+  {
+   "id": "Q135713425",
+   "title": "Focker-in-Law",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-25",
+   "minutes": 105,
+   "mpa": "PG-13",
+   "genres": [
+    "Comedy"
+   ],
+   "imdb": "tt34966140",
+   "article": "Focker_In-Law",
+   "about": "Focker In-Law is a 2026 American comedy film written and directed by John Hamburg from a story by Hamburg, Ilana Glazer, and Austen Earl.",
+   "open": "thingswewatch://film?q=Q135713425"
   },
   {
    "id": "Q136650058",
@@ -277,10 +279,11 @@
    "year": 2026,
    "status": "now",
    "opened": "2026-12-04",
+   "minutes": 110,
    "mpa": "R",
    "genres": [
-    "Action comedy",
-    "Christmas"
+    "Christmas",
+    "Action comedy"
    ],
    "imdb": "tt32432428",
    "article": "Violent_Night_2",
@@ -414,30 +417,14 @@
    "minutes": 102,
    "mpa": "PG",
    "genres": [
-    "Fantasy",
     "Comedy",
-    "Adventure"
+    "Adventure",
+    "Musical"
    ],
    "imdb": "tt14413964",
    "article": "Steps_(film)",
    "about": "Steps is a 2026 American animated fantasy comedy film directed by Alyce Tzue and John Ripa, loosely based on the fairy tale Cinderella from an idea by the Garfunkel and Oates duo Riki Lindhome and Kate Micucci.",
    "open": "thingswewatch://film?q=Q140324214"
-  },
-  {
-   "id": "Q129998561",
-   "title": "The Man with the Bag",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-12-02",
-   "mpa": "PG",
-   "genres": [
-    "Action comedy",
-    "Christmas"
-   ],
-   "imdb": "tt16995302",
-   "article": "The_Man_with_the_Bag_(film)",
-   "about": "The Man with the Bag is a 2026 American Christmas adventure comedy film directed by Adam Shankman and written by Allan Rice.",
-   "open": "thingswewatch://film?q=Q129998561"
   },
   {
    "id": "Q141189422",
@@ -455,14 +442,30 @@
    "open": "thingswewatch://film?q=Q141189422"
   },
   {
+   "id": "Q129998561",
+   "title": "The Man with the Bag",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-02",
+   "mpa": "PG",
+   "genres": [
+    "Christmas",
+    "Action comedy"
+   ],
+   "imdb": "tt16995302",
+   "article": "The_Man_with_the_Bag_(film)",
+   "about": "The Man with the Bag is a 2026 American Christmas adventure comedy film directed by Adam Shankman and written by Allan Rice.",
+   "open": "thingswewatch://film?q=Q129998561"
+  },
+  {
    "id": "Q136757568",
    "title": "Heartland",
    "year": 2026,
    "status": "now",
    "opened": "2026-11-13",
    "genres": [
-    "Thriller",
-    "Mystery"
+    "Mystery",
+    "Thriller"
    ],
    "imdb": "tt38213251",
    "article": "Heartland_(2026_film)",
@@ -556,8 +559,8 @@
    "status": "now",
    "opened": "2026-12-04",
    "genres": [
-    "Thriller",
-    "Survival"
+    "Survival",
+    "Thriller"
    ],
    "imdb": "tt29634374",
    "article": "Above_the_Below",
@@ -570,10 +573,12 @@
    "year": 2026,
    "status": "soon",
    "opened": "2026-12-25",
+   "minutes": 141,
+   "mpa": "PG-13",
    "genres": [
-    "Biographical",
+    "Drama",
     "Comedy",
-    "Drama"
+    "Biographical"
    ],
    "rt": "95%",
    "imdb": "tt37171180",
