@@ -4,7 +4,7 @@
  "name": "Providence",
  "state": "RI",
  "tz": "America/New_York",
- "built": "2026-12-21T14:52",
+ "built": "2026-12-24T12:20",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -126,8 +126,8 @@
    "minutes": 150,
    "mpa": "PG-13",
    "genres": [
-    "Adventure",
     "Action",
+    "Adventure",
     "Science fiction"
    ],
    "imdb": "tt21357150",
@@ -162,8 +162,8 @@
    "mpa": "PG-13",
    "genres": [
     "Drama",
-    "Adventure",
-    "Action"
+    "Action",
+    "Adventure"
    ],
    "rt": "74%",
    "imdb": "tt32558705",
@@ -181,8 +181,8 @@
    "mpa": "R",
    "genres": [
     "Drama",
-    "Historical",
-    "LGBTQ-related"
+    "LGBTQ-related",
+    "Historical"
    ],
    "rt": "86%",
    "imdb": "tt35511966",
@@ -282,8 +282,8 @@
    "minutes": 110,
    "mpa": "R",
    "genres": [
-    "Christmas",
-    "Action comedy"
+    "Action comedy",
+    "Christmas"
    ],
    "imdb": "tt32432428",
    "article": "Violent_Night_2",
@@ -341,6 +341,24 @@
    "open": "thingswewatch://film?q=Q131381634"
   },
   {
+   "id": "Q139042812",
+   "title": "Club Kid",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-26",
+   "minutes": 121,
+   "mpa": "R",
+   "genres": [
+    "Drama",
+    "Independent"
+   ],
+   "rt": "98%",
+   "imdb": "tt38058097",
+   "article": "Club_Kid_(film)",
+   "about": "Club Kid is a 2026 American independent comedy-drama film written, directed, and starring Jordan Firstman, in his feature directorial debut.",
+   "open": "thingswewatch://film?q=Q139042812"
+  },
+  {
    "id": "Q134520822",
    "title": "How to Rob a Bank",
    "year": 2026,
@@ -391,24 +409,6 @@
    "open": "thingswewatch://film?q=Q137722359"
   },
   {
-   "id": "Q139042812",
-   "title": "Club Kid",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-26",
-   "minutes": 121,
-   "mpa": "R",
-   "genres": [
-    "Drama",
-    "Independent"
-   ],
-   "rt": "98%",
-   "imdb": "tt38058097",
-   "article": "Club_Kid_(film)",
-   "about": "Club Kid is a 2026 American independent comedy-drama film written, directed, and starring Jordan Firstman, in his feature directorial debut.",
-   "open": "thingswewatch://film?q=Q139042812"
-  },
-  {
    "id": "Q140324214",
    "title": "Steps",
    "year": 2026,
@@ -417,29 +417,14 @@
    "minutes": 102,
    "mpa": "PG",
    "genres": [
+    "Fantasy",
     "Comedy",
-    "Adventure",
-    "Musical"
+    "Adventure"
    ],
    "imdb": "tt14413964",
    "article": "Steps_(film)",
    "about": "Steps is a 2026 American animated fantasy comedy film directed by Alyce Tzue and John Ripa, loosely based on the fairy tale Cinderella from an idea by the Garfunkel and Oates duo Riki Lindhome and Kate Micucci.",
    "open": "thingswewatch://film?q=Q140324214"
-  },
-  {
-   "id": "Q141189422",
-   "title": "Guarding Stars",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-18",
-   "genres": [
-    "Romantic comedy",
-    "Christmas"
-   ],
-   "imdb": "tt6611324",
-   "article": "Guarding_Stars",
-   "about": "Guarding Stars is a 2026 American Christmas romantic comedy film directed by Elizabeth Allen Rosenbaum from a screenplay by Erin Cardillo, Richard Keith, Gina Matthews, and Grant Scharbo, based on the 2022 novel The Bodyguard by Katherine Center.",
-   "open": "thingswewatch://film?q=Q141189422"
   },
   {
    "id": "Q129998561",
@@ -449,13 +434,28 @@
    "opened": "2026-12-02",
    "mpa": "PG",
    "genres": [
-    "Christmas",
-    "Action comedy"
+    "Action comedy",
+    "Christmas"
    ],
    "imdb": "tt16995302",
    "article": "The_Man_with_the_Bag_(film)",
-   "about": "The Man with the Bag is a 2026 American Christmas adventure comedy film directed by Adam Shankman and written by Allan Rice.",
+   "about": "The Man with the Bag is a 2026 American Christmas action comedy film directed by Adam Shankman and written by Allan Rice.",
    "open": "thingswewatch://film?q=Q129998561"
+  },
+  {
+   "id": "Q141189422",
+   "title": "Guarding Stars",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-18",
+   "genres": [
+    "Christmas",
+    "Romantic comedy"
+   ],
+   "imdb": "tt6611324",
+   "article": "Guarding_Stars",
+   "about": "Guarding Stars is a 2026 American Christmas romantic comedy film directed by Elizabeth Allen Rosenbaum from a screenplay by Erin Cardillo, Richard Keith, Gina Matthews, and Grant Scharbo, based on the 2022 novel The Bodyguard by Katherine Center.",
+   "open": "thingswewatch://film?q=Q141189422"
   },
   {
    "id": "Q136757568",
@@ -464,8 +464,8 @@
    "status": "now",
    "opened": "2026-11-13",
    "genres": [
-    "Mystery",
-    "Thriller"
+    "Thriller",
+    "Mystery"
    ],
    "imdb": "tt38213251",
    "article": "Heartland_(2026_film)",
@@ -485,7 +485,7 @@
    ],
    "imdb": "tt34491649",
    "article": "Zero_A.D.:_The_Birth_of_Christ",
-   "about": "Zero A. D.: The Birth of Christ is a 2026 American epic biblical drama film set during the Massacre of the Innocents as told in the Gospel of Matthew from the Bible.",
+   "about": "Zero A.D.: The Birth of Christ is a 2026 American epic biblical drama film set during the Massacre of the Innocents as told in the Gospel of Matthew from the Bible.",
    "open": "thingswewatch://film?q=Q131144618"
   },
   {
@@ -559,8 +559,8 @@
    "status": "now",
    "opened": "2026-12-04",
    "genres": [
-    "Survival",
-    "Thriller"
+    "Thriller",
+    "Survival"
    ],
    "imdb": "tt29634374",
    "article": "Above_the_Below",
@@ -587,6 +587,37 @@
    "open": "thingswewatch://film?q=Q135267913"
   },
   {
+   "id": "Q136766457",
+   "title": "Jumanji: Open World",
+   "year": 2026,
+   "status": "soon",
+   "opened": "2026-12-25",
+   "minutes": 121,
+   "genres": [
+    "Comedy",
+    "Adventure"
+   ],
+   "imdb": "tt26735127",
+   "article": "Jumanji:_Open_World",
+   "about": "Jumanji: Open World is a 2026 American action-adventure film co-produced and directed by Jake Kasdan, who co-wrote it with Jeff Pinkner and Scott Rosenberg.",
+   "open": "thingswewatch://film?q=Q136766457"
+  },
+  {
+   "id": "Q134272423",
+   "title": "Mr. Irrelevant",
+   "year": 2026,
+   "status": "soon",
+   "opened": "2026-12-25",
+   "genres": [
+    "Biographical",
+    "Sport"
+   ],
+   "imdb": "tt30093348",
+   "article": "Mr._Irrelevant_(film)",
+   "about": "Mr.",
+   "open": "thingswewatch://film?q=Q134272423"
+  },
+  {
    "id": "Q134114137",
    "title": "Pendulum",
    "year": 2027,
@@ -600,7 +631,7 @@
    ],
    "imdb": "tt34378250",
    "article": "Pendulum_(2027_film)",
-   "about": "Pendulum is an upcoming American horror mystery thriller film written and directed by Mark Heyman, starring Joseph Gordon-Levitt, Phoebe Dynevor, Jacki Weaver and Norman Reedus, and produced by Darren Aronofsky.",
+   "about": "Pendulum is an upcoming American psychological thriller film written and directed by Mark Heyman, starring Joseph Gordon-Levitt, Phoebe Dynevor, Jacki Weaver and Norman Reedus, and produced by Darren Aronofsky.",
    "open": "thingswewatch://film?q=Q134114137"
   }
  ],
