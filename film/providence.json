@@ -4,7 +4,7 @@
  "name": "Providence",
  "state": "RI",
  "tz": "America/New_York",
- "built": "2026-12-24T12:20",
+ "built": "2026-12-25T12:15",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -126,9 +126,9 @@
    "minutes": 150,
    "mpa": "PG-13",
    "genres": [
-    "Action",
     "Adventure",
-    "Science fiction"
+    "Action",
+    "Superhero"
    ],
    "imdb": "tt21357150",
    "article": "Avengers:_Doomsday",
@@ -144,12 +144,12 @@
    "minutes": 150,
    "mpa": "PG-13",
    "genres": [
-    "Science fiction",
-    "Epic"
+    "Epic",
+    "Science fiction"
    ],
    "imdb": "tt31378509",
    "article": "Dune:_Part_Three",
-   "about": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan.",
+   "about": "Dune: Part Three is a 2026 epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan.",
    "open": "thingswewatch://film?q=Q124714245"
   },
   {
@@ -162,8 +162,8 @@
    "mpa": "PG-13",
    "genres": [
     "Drama",
-    "Action",
-    "Adventure"
+    "Adventure",
+    "Action"
    ],
    "rt": "74%",
    "imdb": "tt32558705",
@@ -177,34 +177,18 @@
    "year": 2026,
    "status": "now",
    "opened": "2026-12-02",
-   "minutes": 155,
+   "minutes": 159,
    "mpa": "R",
    "genres": [
     "Drama",
-    "LGBTQ-related",
-    "Historical"
+    "War",
+    "LGBTQ-related"
    ],
    "rt": "86%",
    "imdb": "tt35511966",
    "article": "La_bola_negra",
    "about": "La bola negra, also known as The Black Ball, is a 2026 queer epic drama film directed by Javier Calvo and Javier Ambrossi, from a screenplay they co-wrote with Alberto Conejero, inspired by the incomplete play of the same name by Federico García Lorca and Conejero's play La piedra oscura.",
    "open": "thingswewatch://film?q=Q134548431"
-  },
-  {
-   "id": "Q135713425",
-   "title": "Focker-in-Law",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-25",
-   "minutes": 105,
-   "mpa": "PG-13",
-   "genres": [
-    "Comedy"
-   ],
-   "imdb": "tt34966140",
-   "article": "Focker_In-Law",
-   "about": "Focker In-Law is a 2026 American comedy film written and directed by John Hamburg from a story by Hamburg, Ilana Glazer, and Austen Earl.",
-   "open": "thingswewatch://film?q=Q135713425"
   },
   {
    "id": "Q136650058",
@@ -224,6 +208,22 @@
    "open": "thingswewatch://film?q=Q136650058"
   },
   {
+   "id": "Q135713425",
+   "title": "Focker-in-Law",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-25",
+   "minutes": 105,
+   "mpa": "PG-13",
+   "genres": [
+    "Comedy"
+   ],
+   "imdb": "tt34966140",
+   "article": "Focker_In-Law",
+   "about": "Focker In-Law is a 2026 American comedy film written and directed by John Hamburg from a story by Hamburg, Ilana Glazer, and Austen Earl.",
+   "open": "thingswewatch://film?q=Q135713425"
+  },
+  {
    "id": "Q134236545",
    "title": "The Further Mis-Adventures of Cliff Booth",
    "year": 2026,
@@ -241,6 +241,22 @@
    "open": "thingswewatch://film?q=Q134236545"
   },
   {
+   "id": "Q136766457",
+   "title": "Jumanji: Open World",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-25",
+   "minutes": 121,
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ],
+   "imdb": "tt26735127",
+   "article": "Jumanji:_Open_World",
+   "about": "Jumanji: Open World is a 2026 American action-adventure film co-produced and directed by Jake Kasdan, who co-wrote it with Jeff Pinkner and Scott Rosenberg.",
+   "open": "thingswewatch://film?q=Q136766457"
+  },
+  {
    "id": "Q133885802",
    "title": "The Debut",
    "year": 2026,
@@ -255,6 +271,25 @@
    "article": "The_Debut_(2026_film)",
    "about": "The Debut is a 2026 American musical comedy-drama film written, directed, and co-produced by Jesse Eisenberg.",
    "open": "thingswewatch://film?q=Q133885802"
+  },
+  {
+   "id": "Q135267913",
+   "title": "Artificial",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-25",
+   "minutes": 141,
+   "mpa": "PG-13",
+   "genres": [
+    "Drama",
+    "Biographical",
+    "Comedy"
+   ],
+   "rt": "95%",
+   "imdb": "tt37171180",
+   "article": "Artificial_(2026_film)",
+   "about": "Artificial is a 2026 biographical film directed and co-produced by Luca Guadagnino and written by Simon Rich.",
+   "open": "thingswewatch://film?q=Q135267913"
   },
   {
    "id": "Q136458718",
@@ -417,9 +452,9 @@
    "minutes": 102,
    "mpa": "PG",
    "genres": [
+    "Adventure",
     "Fantasy",
-    "Comedy",
-    "Adventure"
+    "Comedy"
    ],
    "imdb": "tt14413964",
    "article": "Steps_(film)",
@@ -504,6 +539,21 @@
    "open": "thingswewatch://film?q=Q138029709"
   },
   {
+   "id": "Q134272423",
+   "title": "Mr. Irrelevant",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-12-25",
+   "genres": [
+    "Biographical",
+    "Sport"
+   ],
+   "imdb": "tt30093348",
+   "article": "Mr._Irrelevant_(film)",
+   "about": "Mr.",
+   "open": "thingswewatch://film?q=Q134272423"
+  },
+  {
    "id": "Q132168877",
    "title": "November 1963",
    "year": 2026,
@@ -566,56 +616,6 @@
    "article": "Above_the_Below",
    "about": "Above the Below is a 2026 survival thriller film co-directed by Idris Elba and Martin Owen.",
    "open": "thingswewatch://film?q=Q125822675"
-  },
-  {
-   "id": "Q135267913",
-   "title": "Artificial",
-   "year": 2026,
-   "status": "soon",
-   "opened": "2026-12-25",
-   "minutes": 141,
-   "mpa": "PG-13",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Biographical"
-   ],
-   "rt": "95%",
-   "imdb": "tt37171180",
-   "article": "Artificial_(2026_film)",
-   "about": "Artificial is a 2026 biographical film directed and co-produced by Luca Guadagnino and written by Simon Rich.",
-   "open": "thingswewatch://film?q=Q135267913"
-  },
-  {
-   "id": "Q136766457",
-   "title": "Jumanji: Open World",
-   "year": 2026,
-   "status": "soon",
-   "opened": "2026-12-25",
-   "minutes": 121,
-   "genres": [
-    "Comedy",
-    "Adventure"
-   ],
-   "imdb": "tt26735127",
-   "article": "Jumanji:_Open_World",
-   "about": "Jumanji: Open World is a 2026 American action-adventure film co-produced and directed by Jake Kasdan, who co-wrote it with Jeff Pinkner and Scott Rosenberg.",
-   "open": "thingswewatch://film?q=Q136766457"
-  },
-  {
-   "id": "Q134272423",
-   "title": "Mr. Irrelevant",
-   "year": 2026,
-   "status": "soon",
-   "opened": "2026-12-25",
-   "genres": [
-    "Biographical",
-    "Sport"
-   ],
-   "imdb": "tt30093348",
-   "article": "Mr._Irrelevant_(film)",
-   "about": "Mr.",
-   "open": "thingswewatch://film?q=Q134272423"
   },
   {
    "id": "Q134114137",
