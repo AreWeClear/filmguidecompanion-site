@@ -1,0 +1,38 @@
+# Rebuilds the genre index once a week and publishes it at thefilmcompanion.com/film/genres/<key>.json.
+# Film Guide's Ask search downloads these files; the phone never sends what you typed anywhere.
+name: Build genre index
+
+on:
+  schedule:
+    - cron: "41 9 * * 1"    # Mondays, 9:41 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-film
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build every genre
+        run: python3 -I builder/genres.py
+      - name: Publish
+        run: |
+          mkdir -p film/genres
+          cp builder/out/genres/*.json film/genres/
+          git config user.name "Film Guide genre builder"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add film/genres
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Genre index rebuilt $(date -u '+%Y-%m-%d')"
+          git pull --rebase
+          git push

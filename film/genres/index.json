@@ -1,0 +1,713 @@
+{
+"v": 1,
+"built": "2026-12-25",
+"credits": [
+"Film details: Wikidata (CC0)",
+"Genre categories and descriptions: Wikipedia (CC BY-SA)",
+"Genre labels follow Library of Congress Genre/Form Terms"
+],
+"terms": [
+{
+"key": "screwball",
+"label": "Screwball comedy",
+"lcgft": "Screwball comedy films",
+"words": [
+"screwball"
+],
+"count": 270
+},
+{
+"key": "romcom",
+"label": "Romantic comedy",
+"lcgft": "Romantic comedy films",
+"words": [
+"rom com",
+"rom-com",
+"romcom",
+"romantic comedy",
+"romantic comedies"
+],
+"count": 5376
+},
+{
+"key": "noir",
+"label": "Film noir",
+"lcgft": "Film noir",
+"words": [
+"film noir",
+"noir"
+],
+"count": 1431
+},
+{
+"key": "neonoir",
+"label": "Neo-noir",
+"lcgft": "Neo-noir films",
+"words": [
+"neo-noir",
+"neo noir",
+"neonoir"
+],
+"count": 730
+},
+{
+"key": "slasher",
+"label": "Slasher",
+"lcgft": "Slasher films",
+"words": [
+"slasher",
+"slashers"
+],
+"count": 1049
+},
+{
+"key": "zombie",
+"label": "Zombie",
+"lcgft": "Zombie films",
+"words": [
+"zombie",
+"zombies"
+],
+"count": 661
+},
+{
+"key": "vampire",
+"label": "Vampire",
+"lcgft": "Vampire films",
+"words": [
+"vampire",
+"vampires",
+"dracula"
+],
+"count": 577
+},
+{
+"key": "foundfootage",
+"label": "Found footage",
+"lcgft": "Found footage films",
+"words": [
+"found footage"
+],
+"count": 316
+},
+{
+"key": "folkhorror",
+"label": "Folk horror",
+"lcgft": "Folk horror films",
+"words": [
+"folk horror"
+],
+"count": 65
+},
+{
+"key": "supernatural",
+"label": "Supernatural horror",
+"lcgft": "Supernatural horror films",
+"words": [
+"supernatural",
+"ghost",
+"ghosts",
+"haunted",
+"possession",
+"exorcism"
+],
+"count": 5163
+},
+{
+"key": "bodyhorror",
+"label": "Body horror",
+"lcgft": "Body horror films",
+"words": [
+"body horror"
+],
+"count": 201
+},
+{
+"key": "horrorcomedy",
+"label": "Horror comedy",
+"lcgft": "Horror comedy films",
+"words": [
+"horror comedy",
+"horror comedies",
+"comedy horror",
+"scary funny"
+],
+"count": 1499
+},
+{
+"key": "psychthriller",
+"label": "Psychological thriller",
+"lcgft": "Psychological thriller films",
+"words": [
+"psychological thriller",
+"psychological thrillers",
+"mind-bending",
+"mind bending"
+],
+"count": 1152
+},
+{
+"key": "erotic",
+"label": "Erotic thriller",
+"lcgft": "Erotic thriller films",
+"words": [
+"erotic thriller",
+"erotic thrillers"
+],
+"count": 384
+},
+{
+"key": "political",
+"label": "Political thriller",
+"lcgft": "Political thriller films",
+"words": [
+"political thriller",
+"political thrillers",
+"conspiracy",
+"conspiracy thriller"
+],
+"count": 337
+},
+{
+"key": "legal",
+"label": "Legal drama",
+"lcgft": "Legal films",
+"words": [
+"courtroom",
+"legal drama",
+"legal thriller",
+"lawyer",
+"trial"
+],
+"count": 433
+},
+{
+"key": "heist",
+"label": "Heist",
+"lcgft": "Heist films",
+"words": [
+"heist",
+"heists",
+"caper",
+"robbery"
+],
+"count": 626
+},
+{
+"key": "spy",
+"label": "Spy",
+"lcgft": "Spy films",
+"words": [
+"spy",
+"spies",
+"espionage",
+"secret agent"
+],
+"count": 1012
+},
+{
+"key": "gangster",
+"label": "Gangster",
+"lcgft": "Gangster films",
+"words": [
+"gangster",
+"gangsters",
+"mob",
+"mafia"
+],
+"count": 507
+},
+{
+"key": "whodunit",
+"label": "Whodunit",
+"lcgft": "Detective and mystery films",
+"words": [
+"whodunit",
+"whodunnit",
+"murder mystery",
+"detective"
+],
+"count": 910
+},
+{
+"key": "buddycop",
+"label": "Buddy cop",
+"lcgft": "Buddy films",
+"words": [
+"buddy cop",
+"buddy cops",
+"buddy film",
+"buddy movie"
+],
+"count": 904
+},
+{
+"key": "martialarts",
+"label": "Martial arts",
+"lcgft": "Martial arts films",
+"words": [
+"martial arts",
+"kung fu",
+"karate",
+"wuxia"
+],
+"count": 1280
+},
+{
+"key": "swashbuckler",
+"label": "Swashbuckler",
+"lcgft": "Swashbuckler films",
+"words": [
+"swashbuckler",
+"swashbuckling",
+"pirate",
+"pirates"
+],
+"count": 444
+},
+{
+"key": "swordsandal",
+"label": "Sword-and-sandal",
+"lcgft": "Peplum films",
+"words": [
+"sword and sandal",
+"sword-and-sandal",
+"peplum",
+"ancient rome",
+"gladiator"
+],
+"count": 213
+},
+{
+"key": "western",
+"label": "Western",
+"lcgft": "Western films",
+"words": [
+"western",
+"westerns",
+"cowboy",
+"cowboys"
+],
+"count": 5211
+},
+{
+"key": "spaghetti",
+"label": "Spaghetti Western",
+"lcgft": "Spaghetti Westerns",
+"words": [
+"spaghetti western",
+"spaghetti westerns"
+],
+"count": 383
+},
+{
+"key": "war",
+"label": "War",
+"lcgft": "War films",
+"words": [
+"war movie",
+"war movies",
+"war film",
+"war films",
+"world war",
+"vietnam war",
+"combat"
+],
+"count": 4151
+},
+{
+"key": "epic",
+"label": "Epic",
+"lcgft": "Epic films",
+"words": [
+"epic",
+"epics",
+"sweeping"
+],
+"count": 488
+},
+{
+"key": "costume",
+"label": "Period drama",
+"lcgft": "Historical films",
+"words": [
+"period drama",
+"period piece",
+"costume drama",
+"historical drama",
+"regency",
+"victorian"
+],
+"count": 2882
+},
+{
+"key": "biopic",
+"label": "Biographical",
+"lcgft": "Biographical films",
+"words": [
+"biopic",
+"biopics",
+"biographical",
+"true story",
+"based on a true story"
+],
+"count": 3574
+},
+{
+"key": "sports",
+"label": "Sports",
+"lcgft": "Sports films",
+"words": [
+"sports",
+"sport",
+"boxing",
+"baseball",
+"football",
+"basketball",
+"underdog"
+],
+"count": 2033
+},
+{
+"key": "musical",
+"label": "Musical",
+"lcgft": "Musical films",
+"words": [
+"musical",
+"musicals",
+"song and dance"
+],
+"count": 4833
+},
+{
+"key": "dance",
+"label": "Dance",
+"lcgft": "Dance films",
+"words": [
+"dance movie",
+"dance film",
+"dancing"
+],
+"count": 235
+},
+{
+"key": "disaster",
+"label": "Disaster",
+"lcgft": "Disaster films",
+"words": [
+"disaster",
+"disaster movie",
+"earthquake",
+"tsunami"
+],
+"count": 509
+},
+{
+"key": "monster",
+"label": "Monster",
+"lcgft": "Monster films",
+"words": [
+"monster",
+"monsters",
+"creature feature",
+"kaiju",
+"godzilla"
+],
+"count": 2004
+},
+{
+"key": "spaceopera",
+"label": "Space opera",
+"lcgft": "Space opera films",
+"words": [
+"space opera",
+"outer space",
+"space adventure",
+"in space"
+],
+"count": 280
+},
+{
+"key": "cyberpunk",
+"label": "Cyberpunk",
+"lcgft": "Cyberpunk films",
+"words": [
+"cyberpunk"
+],
+"count": 132
+},
+{
+"key": "dystopian",
+"label": "Dystopian",
+"lcgft": "Dystopian films",
+"words": [
+"dystopian",
+"dystopia",
+"post-apocalyptic",
+"post apocalyptic",
+"apocalypse",
+"apocalyptic"
+],
+"count": 567
+},
+{
+"key": "timetravel",
+"label": "Time travel",
+"lcgft": "Time travel films",
+"words": [
+"time travel",
+"time-travel",
+"time loop"
+],
+"count": 208
+},
+{
+"key": "alien",
+"label": "Alien invasion",
+"lcgft": "Alien films",
+"words": [
+"alien",
+"aliens",
+"alien invasion",
+"extraterrestrial",
+"ufo"
+],
+"count": 130
+},
+{
+"key": "superhero",
+"label": "Superhero",
+"lcgft": "Superhero films",
+"words": [
+"superhero",
+"superheroes",
+"comic book",
+"marvel",
+"dc comics"
+],
+"count": 425
+},
+{
+"key": "comingofage",
+"label": "Coming-of-age",
+"lcgft": "Coming-of-age films",
+"words": [
+"coming of age",
+"coming-of-age",
+"growing up"
+],
+"count": 1450
+},
+{
+"key": "teen",
+"label": "Teen",
+"lcgft": "Teen films",
+"words": [
+"teen",
+"teens",
+"teenage",
+"high school"
+],
+"count": 2514
+},
+{
+"key": "road",
+"label": "Road movie",
+"lcgft": "Road films",
+"words": [
+"road movie",
+"road movies",
+"road trip"
+],
+"count": 784
+},
+{
+"key": "prison",
+"label": "Prison",
+"lcgft": "Prison films",
+"words": [
+"prison",
+"jail",
+"escape"
+],
+"count": 600
+},
+{
+"key": "survival",
+"label": "Survival",
+"lcgft": "Survival films",
+"words": [
+"survival",
+"stranded",
+"wilderness"
+],
+"count": 271
+},
+{
+"key": "blackcomedy",
+"label": "Black comedy",
+"lcgft": "Black comedy films",
+"words": [
+"black comedy",
+"dark comedy",
+"dark comedies",
+"black comedies"
+],
+"count": 1252
+},
+{
+"key": "satire",
+"label": "Satire",
+"lcgft": "Satirical films",
+"words": [
+"satire",
+"satirical",
+"satires"
+],
+"count": 799
+},
+{
+"key": "parody",
+"label": "Parody",
+"lcgft": "Parody films",
+"words": [
+"parody",
+"parodies",
+"spoof",
+"spoofs"
+],
+"count": 788
+},
+{
+"key": "mockumentary",
+"label": "Mockumentary",
+"lcgft": "Mockumentary films",
+"words": [
+"mockumentary",
+"mockumentaries"
+],
+"count": 261
+},
+{
+"key": "slapstick",
+"label": "Slapstick",
+"lcgft": "Slapstick comedy films",
+"words": [
+"slapstick"
+],
+"count": 424
+},
+{
+"key": "sexcomedy",
+"label": "Sex comedy",
+"lcgft": "Sex comedy films",
+"words": [
+"sex comedy",
+"sex comedies"
+],
+"count": 500
+},
+{
+"key": "actioncomedy",
+"label": "Action comedy",
+"lcgft": "Action comedy films",
+"words": [
+"action comedy",
+"action comedies"
+],
+"count": 952
+},
+{
+"key": "melodrama",
+"label": "Melodrama",
+"lcgft": "Melodramas (Motion pictures)",
+"words": [
+"melodrama",
+"melodramas",
+"weepie",
+"tearjerker",
+"women's picture"
+],
+"count": 1032
+},
+{
+"key": "precode",
+"label": "Pre-Code",
+"lcgft": "Pre-Code films",
+"words": [
+"pre-code",
+"pre code",
+"precode"
+],
+"count": 159
+},
+{
+"key": "silent",
+"label": "Silent",
+"lcgft": "Silent films",
+"words": [
+"silent film",
+"silent films",
+"silent movie",
+"silent movies",
+"silent era"
+],
+"count": 9269
+},
+{
+"key": "christmas",
+"label": "Christmas",
+"lcgft": "Christmas films",
+"words": [
+"christmas",
+"xmas",
+"holiday movie"
+],
+"count": 827
+},
+{
+"key": "stopmotion",
+"label": "Stop-motion",
+"lcgft": "Stop-motion animation films",
+"words": [
+"stop motion",
+"stop-motion",
+"claymation"
+],
+"count": 281
+},
+{
+"key": "anthology",
+"label": "Anthology",
+"lcgft": "Anthology films",
+"words": [
+"anthology"
+],
+"count": 559
+},
+{
+"key": "cult",
+"label": "Cult film",
+"lcgft": "Cult films",
+"words": [
+"cult classic",
+"cult classics",
+"cult film",
+"cult movie"
+],
+"count": 21
+},
+{
+"key": "bmovie",
+"label": "B movie",
+"lcgft": "B films",
+"words": [
+"b movie",
+"b-movie",
+"b movies",
+"drive-in"
+],
+"count": 61
+}
+]
+}
