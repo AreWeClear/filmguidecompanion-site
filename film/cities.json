@@ -10,8 +10,8 @@
    "tz": "America/Denver",
    "file": "https://thefilmcompanion.com/film/albuquerque.json",
    "theaters": 13,
-   "films": 31,
-   "built": "2026-12-25T10:15"
+   "films": 28,
+   "built": "2026-12-26T09:28"
   },
   {
    "key": "providence",
@@ -22,8 +22,8 @@
    "tz": "America/New_York",
    "file": "https://thefilmcompanion.com/film/providence.json",
    "theaters": 8,
-   "films": 31,
-   "built": "2026-12-25T12:15"
+   "films": 28,
+   "built": "2026-12-26T11:28"
   }
  ]
 }
