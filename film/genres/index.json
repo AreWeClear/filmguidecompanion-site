@@ -1,6 +1,6 @@
 {
 "v": 1,
-"built": "2026-12-25",
+"built": "2026-12-28",
 "credits": [
 "Film details: Wikidata (CC0)",
 "Genre categories and descriptions: Wikipedia (CC BY-SA)",
@@ -48,7 +48,7 @@
 "neo noir",
 "neonoir"
 ],
-"count": 730
+"count": 732
 },
 {
 "key": "slasher",
@@ -58,7 +58,7 @@
 "slasher",
 "slashers"
 ],
-"count": 1049
+"count": 1047
 },
 {
 "key": "zombie",
@@ -111,7 +111,7 @@
 "possession",
 "exorcism"
 ],
-"count": 5163
+"count": 5078
 },
 {
 "key": "bodyhorror",
@@ -120,7 +120,7 @@
 "words": [
 "body horror"
 ],
-"count": 201
+"count": 200
 },
 {
 "key": "horrorcomedy",
@@ -144,7 +144,7 @@
 "mind-bending",
 "mind bending"
 ],
-"count": 1152
+"count": 1159
 },
 {
 "key": "erotic",
@@ -154,7 +154,7 @@
 "erotic thriller",
 "erotic thrillers"
 ],
-"count": 384
+"count": 382
 },
 {
 "key": "political",
@@ -166,7 +166,7 @@
 "conspiracy",
 "conspiracy thriller"
 ],
-"count": 337
+"count": 338
 },
 {
 "key": "legal",
@@ -191,7 +191,7 @@
 "caper",
 "robbery"
 ],
-"count": 626
+"count": 625
 },
 {
 "key": "spy",
@@ -215,7 +215,7 @@
 "mob",
 "mafia"
 ],
-"count": 507
+"count": 510
 },
 {
 "key": "whodunit",
@@ -227,7 +227,7 @@
 "murder mystery",
 "detective"
 ],
-"count": 910
+"count": 912
 },
 {
 "key": "buddycop",
@@ -288,7 +288,7 @@
 "cowboy",
 "cowboys"
 ],
-"count": 5211
+"count": 5209
 },
 {
 "key": "spaghetti",
@@ -313,7 +313,7 @@
 "vietnam war",
 "combat"
 ],
-"count": 4151
+"count": 4152
 },
 {
 "key": "epic",
@@ -324,7 +324,7 @@
 "epics",
 "sweeping"
 ],
-"count": 488
+"count": 487
 },
 {
 "key": "costume",
@@ -338,7 +338,7 @@
 "regency",
 "victorian"
 ],
-"count": 2882
+"count": 2888
 },
 {
 "key": "biopic",
@@ -351,7 +351,7 @@
 "true story",
 "based on a true story"
 ],
-"count": 3574
+"count": 3577
 },
 {
 "key": "sports",
@@ -377,7 +377,7 @@
 "musicals",
 "song and dance"
 ],
-"count": 4833
+"count": 4830
 },
 {
 "key": "dance",
@@ -388,7 +388,7 @@
 "dance film",
 "dancing"
 ],
-"count": 235
+"count": 237
 },
 {
 "key": "disaster",
@@ -413,7 +413,7 @@
 "kaiju",
 "godzilla"
 ],
-"count": 2004
+"count": 2005
 },
 {
 "key": "spaceopera",
@@ -448,7 +448,7 @@
 "apocalypse",
 "apocalyptic"
 ],
-"count": 567
+"count": 565
 },
 {
 "key": "timetravel",
@@ -485,7 +485,7 @@
 "marvel",
 "dc comics"
 ],
-"count": 425
+"count": 433
 },
 {
 "key": "comingofage",
@@ -496,7 +496,7 @@
 "coming-of-age",
 "growing up"
 ],
-"count": 1450
+"count": 1447
 },
 {
 "key": "teen",
@@ -508,7 +508,7 @@
 "teenage",
 "high school"
 ],
-"count": 2514
+"count": 2515
 },
 {
 "key": "road",
@@ -530,7 +530,7 @@
 "jail",
 "escape"
 ],
-"count": 600
+"count": 601
 },
 {
 "key": "survival",
@@ -553,7 +553,7 @@
 "dark comedies",
 "black comedies"
 ],
-"count": 1252
+"count": 1251
 },
 {
 "key": "satire",
@@ -564,7 +564,7 @@
 "satirical",
 "satires"
 ],
-"count": 799
+"count": 797
 },
 {
 "key": "parody",
@@ -586,7 +586,7 @@
 "mockumentary",
 "mockumentaries"
 ],
-"count": 261
+"count": 259
 },
 {
 "key": "slapstick",
@@ -605,7 +605,7 @@
 "sex comedy",
 "sex comedies"
 ],
-"count": 500
+"count": 501
 },
 {
 "key": "actioncomedy",
@@ -615,7 +615,7 @@
 "action comedy",
 "action comedies"
 ],
-"count": 952
+"count": 950
 },
 {
 "key": "melodrama",
@@ -628,7 +628,7 @@
 "tearjerker",
 "women's picture"
 ],
-"count": 1032
+"count": 1035
 },
 {
 "key": "precode",
@@ -639,7 +639,7 @@
 "pre code",
 "precode"
 ],
-"count": 159
+"count": 164
 },
 {
 "key": "silent",
@@ -652,7 +652,7 @@
 "silent movies",
 "silent era"
 ],
-"count": 9269
+"count": 9304
 },
 {
 "key": "christmas",
@@ -663,7 +663,7 @@
 "xmas",
 "holiday movie"
 ],
-"count": 827
+"count": 829
 },
 {
 "key": "stopmotion",
@@ -674,7 +674,7 @@
 "stop-motion",
 "claymation"
 ],
-"count": 281
+"count": 280
 },
 {
 "key": "anthology",
@@ -683,7 +683,7 @@
 "words": [
 "anthology"
 ],
-"count": 559
+"count": 558
 },
 {
 "key": "cult",
@@ -707,7 +707,7 @@
 "b movies",
 "drive-in"
 ],
-"count": 61
+"count": 60
 }
 ]
 }
