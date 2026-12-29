@@ -4,7 +4,7 @@
  "name": "Albuquerque",
  "state": "NM",
  "tz": "America/Denver",
- "built": "2026-12-26T09:28",
+ "built": "2026-12-29T11:07",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -220,8 +220,8 @@
    "minutes": 150,
    "mpa": "PG-13",
    "genres": [
-    "Science fiction",
-    "Epic"
+    "Epic",
+    "Science fiction"
    ],
    "imdb": "tt31378509",
    "article": "Dune:_Part_Three",
@@ -283,23 +283,6 @@
    "open": "thingswewatch://film?q=Q135713425"
   },
   {
-   "id": "Q134236545",
-   "title": "The Further Mis-Adventures of Cliff Booth",
-   "year": 2026,
-   "status": "now",
-   "opened": "2026-11-25",
-   "minutes": 140,
-   "mpa": "R",
-   "genres": [
-    "Comedy drama",
-    "Crime drama"
-   ],
-   "imdb": "tt36408401",
-   "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
-   "about": "The Further Mis-Adventures of Cliff Booth is a 2026 American crime comedy drama film directed by David Fincher and written by Quentin Tarantino.",
-   "open": "thingswewatch://film?q=Q134236545"
-  },
-  {
    "id": "Q136766457",
    "title": "Jumanji: Open World",
    "year": 2026,
@@ -314,6 +297,23 @@
    "article": "Jumanji:_Open_World",
    "about": "Jumanji: Open World is a 2026 American action-adventure film co-produced and directed by Jake Kasdan, who co-wrote it with Jeff Pinkner and Scott Rosenberg.",
    "open": "thingswewatch://film?q=Q136766457"
+  },
+  {
+   "id": "Q134236545",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "year": 2026,
+   "status": "now",
+   "opened": "2026-11-25",
+   "minutes": 140,
+   "mpa": "R",
+   "genres": [
+    "Comedy drama",
+    "Crime drama"
+   ],
+   "imdb": "tt36408401",
+   "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+   "about": "The Further Mis-Adventures of Cliff Booth is a 2026 American black comedy crime film directed by David Fincher and written by Quentin Tarantino.",
+   "open": "thingswewatch://film?q=Q134236545"
   },
   {
    "id": "Q133885802",
