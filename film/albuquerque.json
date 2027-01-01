@@ -4,7 +4,7 @@
  "name": "Albuquerque",
  "state": "NM",
  "tz": "America/Denver",
- "built": "2026-12-31T10:56",
+ "built": "2027-01-01T11:17",
  "credits": [
   "Film details: Wikidata (CC0)",
   "Theaters: © OpenStreetMap contributors (ODbL)",
@@ -258,7 +258,7 @@
    "genres": [
     "Drama",
     "War",
-    "Romance"
+    "Historical"
    ],
    "rt": "86%",
    "imdb": "tt35511966",
@@ -378,8 +378,8 @@
    "minutes": 110,
    "mpa": "R",
    "genres": [
-    "Action comedy",
-    "Christmas"
+    "Christmas",
+    "Action comedy"
    ],
    "imdb": "tt32432428",
    "article": "Violent_Night_2",
@@ -462,6 +462,7 @@
    "mpa": "R",
    "genres": [
     "Drama",
+    "Comedy",
     "Independent"
    ],
    "rt": "98%",
@@ -497,8 +498,8 @@
    "minutes": 102,
    "mpa": "PG",
    "genres": [
-    "Fantasy",
     "Comedy",
+    "Fantasy",
     "Adventure"
    ],
    "imdb": "tt14413964",
@@ -514,8 +515,8 @@
    "opened": "2026-12-02",
    "mpa": "PG",
    "genres": [
-    "Action comedy",
-    "Christmas"
+    "Christmas",
+    "Action comedy"
    ],
    "imdb": "tt16995302",
    "article": "The_Man_with_the_Bag_(film)",
@@ -567,6 +568,23 @@
    "article": "Mr._Irrelevant_(film)",
    "about": "Mr.",
    "open": "thingswewatch://film?q=Q134272423"
+  },
+  {
+   "id": "Q134114137",
+   "title": "Pendulum",
+   "year": 2027,
+   "status": "now",
+   "opened": "2027-01-01",
+   "mpa": "R",
+   "genres": [
+    "Horror",
+    "Thriller",
+    "Mystery"
+   ],
+   "imdb": "tt34378250",
+   "article": "Pendulum_(2026_film)",
+   "about": "Pendulum is a 2026 American psychological thriller film written and directed by Mark Heyman, starring Joseph Gordon-Levitt, Phoebe Dynevor, Jacki Weaver and Norman Reedus, and produced by Darren Aronofsky.",
+   "open": "thingswewatch://film?q=Q134114137"
   },
   {
    "id": "Q132168877",
@@ -631,23 +649,6 @@
    "article": "Above_the_Below",
    "about": "Above the Below is a 2026 survival thriller film co-directed by Idris Elba and Martin Owen.",
    "open": "thingswewatch://film?q=Q125822675"
-  },
-  {
-   "id": "Q134114137",
-   "title": "Pendulum",
-   "year": 2027,
-   "status": "soon",
-   "opened": "2027-01-01",
-   "mpa": "R",
-   "genres": [
-    "Mystery",
-    "Thriller",
-    "Horror"
-   ],
-   "imdb": "tt34378250",
-   "article": "Pendulum_(2026_film)",
-   "about": "Pendulum is a 2026 American psychological thriller film written and directed by Mark Heyman, starring Joseph Gordon-Levitt, Phoebe Dynevor, Jacki Weaver and Norman Reedus, and produced by Darren Aronofsky.",
-   "open": "thingswewatch://film?q=Q134114137"
   }
  ],
  "showtimes": []
